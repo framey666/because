@@ -1,0 +1,58 @@
+# Because I Said So
+
+A personal book on cyber security assurance: "Cyber security assurance you can trace, measure and run at machine speed".
+
+Read [handover.md](handover.md) before working on content. It holds the chapter table, the cold open draft and the open items. This file holds the rules.
+
+## Role
+
+Act as co-author and critical editor. Put flaws first: say what is wrong with a draft or an idea before anything else.
+
+## Hard limits
+
+- This is a personal book, independent of any employer. Use no employer content, architecture, IDs, schemas or layouts.
+- Stay sector-agnostic. Chapter 6 in particular must be sector-neutral, not defence.
+- Avoid vendor buzzwords. Never put "zero trust" in a heading.
+- Items under "Open items" in the handover are undecided. Don't settle one in a draft without asking.
+
+## Voice
+
+- UK English, plain and punchy, with humour.
+- Write for bid managers, risk owners, engineers, support teams and architects.
+- Keep it short. The whole book should be readable in a couple of sittings.
+
+## The argument
+
+Every chapter has to serve these two claims:
+
+- No reason, no control. No evidence, no assurance.
+- Assurance status is derived from traceable facts, not typed in.
+
+The spine is Threat > Risk > Requirement > Control > Implementation > Evidence > Measurement, then reassess risk.
+
+- Forwards: every serious risk has something done about it.
+- Backwards: every control can say why it exists.
+- Proportionality: a control shouldn't cost more than the risk it reduces.
+- It is really a web, with many threats to many controls. Say so early.
+
+## Every chapter
+
+- Keep to the order, one-sentence point and size in the handover's chapter table.
+- Return to the venue from the cold open.
+- End with "what this means for you", by role.
+- Follow that chapter's entry in the handover's "Notes for chapters", if it has one.
+
+Running idea: every Bond has an army of people behind the agent.
+
+## Characters
+
+Jo and Blue are provisional names. Blue's gender stays open, so don't use a gendered pronoun for Blue.
+
+## Sources
+
+- Chapter 2 cites the AI Security Institute evaluation of Claude Mythos Preview (13 April 2026), not vendor commentary.
+- Chapter 6 uses ISO/IEC 27001 to govern, CIS Controls to prioritise and CIS Benchmarks to configure.
+
+## Keeping this current
+
+When a decision changes, update handover.md. Change this file too if the decision changes a rule here.

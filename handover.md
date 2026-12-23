@@ -1,0 +1,82 @@
+# Because I Said So: project handover
+
+Subtitle: Cyber security assurance you can trace, measure and run at machine speed
+Status at 23 December 2026: spine, cold open and chapter order agreed. No chapters drafted.
+
+## Suggested project instructions
+
+Act as co-author and critical editor. UK English, plain and punchy, with humour. Put flaws first. Personal book, independent of any employer: use no employer content, architecture, IDs, schemas or layouts.
+
+## Premise
+
+- No reason, no control. No evidence, no assurance.
+- Assurance status should be derived from traceable facts, not typed in.
+- Readers: bid managers, risk owners, engineers, support teams and architects. Sector-agnostic.
+- Readable in a couple of sittings.
+
+## Spine
+
+Threat > Risk > Requirement > Control > Implementation > Evidence > Measurement, then reassess risk.
+
+- Forwards: every serious risk has something done about it.
+- Backwards: every control can say why it exists.
+- Proportionality: a control shouldn't cost more than the risk it reduces.
+- It is really a web (many threats to many controls). Say so early.
+
+## Chapters
+
+| Part | Chapter | One sentence | Size |
+|---|---|---|---|
+| Open | The surprise gig | A dull control saves the night | Short |
+| Why | 1. The logbook | A control without a reason is waste | Short |
+| Why | 2. Minutes, not months | AI shrinks the time you have to respond | Short |
+| How | 3. Pull the thread | Every control traces back to a threat | Medium |
+| How | 4. Enough, not everything | Cost shouldn't exceed the risk reduced | Medium |
+| How | 5. Prove it | Evidence should be produced, not gathered | Long |
+| How | 6. Three layers | Different layers of control answer different questions | Medium |
+| Do | 7. Machines check, people decide | Automate the checking, keep the judgement | Medium |
+| Do | 8. Make them work for it | Break, slow or expose each attack step | Medium |
+| Do | 9. Monday morning | Pick one control and ask why | Short |
+| Close | The first chord | The auditor asks again and gets an answer | Short |
+
+Every chapter returns to the venue and ends with "what this means for you" by role.
+
+## Notes for chapters
+
+- 1: an auditor asks why there is a paper logbook for a server room that no longer exists.
+- 2: cite the AI Security Institute evaluation of Claude Mythos Preview (13 April 2026), not vendor commentary.
+- 6: keep it sector-neutral, not defence. Govern with ISO/IEC 27001, prioritise with CIS Controls, configure with CIS Benchmarks.
+- 8: avoid vendor buzzwords, including the zero trust label in headings.
+- Running idea: every Bond has an army of people behind the agent.
+
+## Cold open (first draft)
+
+At nine on Tuesday morning, the venue announced the gig nobody was supposed to know about. A surprise homecoming show, one night only. The band hadn't played a room this small since they were teenagers, and all four thousand tickets were gone by half past nine.
+
+Somewhere else, a machine read everything the venue had just published about itself: the press release, the staff page, the box office manager's proud little post. It took about forty seconds. Then it started writing.
+
+By Wednesday afternoon, Jo in the box office had an email from the tour manager. Friendly, rushed, all the right in-jokes about the rider. Could Jo check the revised guest list before tomorrow? Just sign in here.
+
+Jo signed in. Of course Jo did. Everything that week was urgent, and this looked exactly like Wednesday.
+
+The attacker didn't touch a thing. Not yet.
+
+On Thursday night, doors opened at seven and the queue went round the block. At ten past eight, a request landed with Blue, the duty manager: new payout account for tonight's takings, raised by Jo, please approve.
+
+Blue was halfway through a pizza with eleven things on fire. Blue very nearly approved it. Everything was urgent, so urgency was no warning at all. But the approval screen said why the rule existed, who owned it, and when it had last caught something.
+
+So Blue rang Jo.
+
+Jo was on the door. Jo hadn't sent anything.
+
+By half past eight the account was locked and the takings were safe, and four thousand people had no idea. Then the lights went down, and a guitar, entirely normal in size, made a noise that rattled the pint glasses in the back row.
+
+Nobody cheered for the dual approval rule. Nobody ever does. That's rather the point of this book.
+
+## Open items
+
+- Names for characters and the heavy rock band (Jo and Blue are provisional; Blue's gender stays open).
+- Later chapter: why sign-in protection failed, and phishing-resistant MFA.
+- Writing in a new personal GitHub repo; Quarto for PDF and e-book.
+- Kindle: pricing and format; open on GitHub from day one or later.
+- Check the licence on the Secure by Design repo before putting it on Kindle.
