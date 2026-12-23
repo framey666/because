@@ -75,7 +75,7 @@ Nobody cheered for the dual approval rule. Nobody ever does. That's rather the p
 
 ## Open items
 
-- Names for characters and the heavy rock band (Ellen is settled; Blue is provisional and Blue's gender stays open).
+- Names for characters and the heavy rock band (Ellen is settled; Blue's name is provisional, but their pronouns are settled as they/them).
 - Later chapter: why sign-in protection failed, and phishing-resistant MFA.
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
 - Kindle: pricing and format; open on GitHub from day one or later.
