@@ -55,19 +55,19 @@ At nine on Tuesday morning, the venue announced the gig nobody was supposed to k
 
 Somewhere else, a machine read everything the venue had just published about itself: the press release, the staff page, the box office manager's proud little post. It took about forty seconds. Then it started writing.
 
-By Wednesday afternoon, Jo in the box office had an email from the tour manager. Friendly, rushed, all the right in-jokes about the rider. Could Jo check the revised guest list before tomorrow? Just sign in here.
+By Wednesday afternoon, Ellen in the box office had an email from the tour manager. Friendly, rushed, all the right in-jokes about the rider. Could Ellen check the revised guest list before tomorrow? Just sign in here.
 
-Jo signed in. Of course Jo did. Everything that week was urgent, and this looked exactly like Wednesday.
+Ellen signed in. Of course Ellen did. Everything that week was urgent, and this looked exactly like Wednesday.
 
 The attacker didn't touch a thing. Not yet.
 
-On Thursday night, doors opened at seven and the queue went round the block. At ten past eight, a request landed with Blue, the duty manager: new payout account for tonight's takings, raised by Jo, please approve.
+On Thursday night, doors opened at seven and the queue went round the block. At ten past eight, a request landed with Blue, the duty manager: new payout account for tonight's takings, raised by Ellen, please approve.
 
-Blue was halfway through a pizza with eleven things on fire. Blue very nearly approved it. Everything was urgent, so urgency was no warning at all. But the approval screen said why the rule existed, who owned it, and when it had last caught something.
+Blue was halfway through a pizza with eleven things on fire, and very nearly approved it. Everything was urgent, so urgency was no warning at all. But the approval screen said why the rule existed, who owned it, and when it had last caught something.
 
-So Blue rang Jo.
+So Blue rang Ellen.
 
-Jo was on the door. Jo hadn't sent anything.
+Ellen was on the door. Ellen hadn't sent anything.
 
 By half past eight the account was locked and the takings were safe, and four thousand people had no idea. Then the lights went down, and a guitar, entirely normal in size, made a noise that rattled the pint glasses in the back row.
 
@@ -75,7 +75,7 @@ Nobody cheered for the dual approval rule. Nobody ever does. That's rather the p
 
 ## Open items
 
-- Names for characters and the heavy rock band (Jo and Blue are provisional; Blue's gender stays open).
+- Names for characters and the heavy rock band (Ellen is settled; Blue's name is provisional, but their pronouns are settled as they/them).
 - Later chapter: why sign-in protection failed, and phishing-resistant MFA.
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
 - Kindle: pricing and format; open on GitHub from day one or later.
