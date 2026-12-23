@@ -69,7 +69,7 @@ So Blue rang Ellen.
 
 Ellen was on the door. Ellen hadn't sent anything.
 
-By half past eight the account was locked and the takings were safe, and four thousand people had no idea. Then the lights went down, and the lead guitarist's iconic green Fender Stratocaster crunched out a power chord that rattled the pint glasses in the back row.
+By half past eight the account was locked and the takings were safe, and four thousand people had no idea. Then the lights went down, and the lead guitarist's famous green Fender Stratocaster crunched out a power chord that rattled the pint glasses in the back row.
 
 Nobody cheered for the dual approval rule. Nobody ever does. That's rather the point of this book.
 
