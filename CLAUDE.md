@@ -46,7 +46,7 @@ Running idea: every Bond has an army of people behind the agent.
 
 ## Characters
 
-Jo and Blue are provisional names. Blue's gender stays open, so don't use a gendered pronoun for Blue.
+Ellen works in the box office. Blue, the duty manager, is a provisional name. Blue's gender stays open, so don't use a gendered pronoun for Blue.
 
 ## Sources
 
