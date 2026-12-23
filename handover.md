@@ -63,7 +63,7 @@ The attacker didn't touch a thing. Not yet.
 
 On Thursday night, doors opened at seven and the queue went round the block. At ten past eight, a request landed with Blue, the duty manager: new payout account for tonight's takings, raised by Ellen, please approve.
 
-Blue was halfway through a pizza with eleven things on fire. Blue very nearly approved it. Everything was urgent, so urgency was no warning at all. But the approval screen said why the rule existed, who owned it, and when it had last caught something.
+Blue was halfway through a pizza with eleven things on fire, and very nearly approved it. Everything was urgent, so urgency was no warning at all. But the approval screen said why the rule existed, who owned it, and when it had last caught something.
 
 So Blue rang Ellen.
 
