@@ -108,7 +108,13 @@ Blue rang the finance manager, who had been asleep in their own bed at 04:12 and
 
 By nine they were standing at the wall, looking at their own handwriting. *Look again in a year, or sooner if an alert catches someone.* It had caught someone. It had also taken under a minute, while everyone involved was asleep.
 
-"I guessed a stranger would get a login once in five years," they said. "That's two in about a month."
+"Did you ever set up the second step?" asked Ellen.
+
+"I had until the end of the month," said the finance manager.
+
+So had the thief. Nobody could say how the password had got out, but it was all anyone had needed. The finance manager set up the second step there and then, with Ellen watching.
+
+"I guessed a stranger would get a login once in five years," said the finance manager. "That's two in about a month."
 
 "Do you want the round-the-clock company?" asked Blue.
 
