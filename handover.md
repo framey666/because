@@ -52,7 +52,7 @@ Every chapter returns to the venue and ends with "what this means for you" by ro
 
 ## Analogies used
 
-One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, torch. 6, the van. 7, smoke alarm.
+One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, smoke alarm. 6, the van. 7, a dog that barks at burglar and postman alike.
 
 ## Cold open (first draft)
 

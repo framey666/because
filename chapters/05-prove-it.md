@@ -93,7 +93,7 @@ That's where evidence is meant to end up: with the person carrying the risk, whi
 | If you are a... | Then... |
 |---|---|
 | Small business owner | Test one thing this week. Get a file back from your backup and open it. If you can't, today is a much better day to find out than the day you need it. |
-| Security professional | Explain it like this: "Owning a torch isn't the same as switching it on and seeing light. Try it before the power cut. Then ask about the one in the car." |
+| Security professional | Explain it like this: "A smoke alarm on the ceiling proves you bought one. Pressing the button proves it works. Now, who's pressed the one in the garage?" |
 | Risk owner | Ask when it was last tried and what happened. Accept "we don't know" once. |
 | Engineer | Make the control complain when it can't do its job. Silence should never be the error message. |
 | Support team | Ask for a practice run, at an awkward hour. You want to find the button before you need it. |
