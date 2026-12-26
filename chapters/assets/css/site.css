@@ -473,6 +473,14 @@
   margin-top: -0.4em;
   font-weight: 650;
 }
+.md-typeset .book-caption {
+  display: inline-block;
+  margin: 0 0 0.6em;
+  padding: 0.3rem 0.8rem;
+  border-left: 4px solid var(--book-amber-edge);
+  background: var(--book-amber-tint);
+  font-size: 0.8rem;
+}
 .md-typeset h1#because-i-said-so::after {
   content: "";
   display: block;

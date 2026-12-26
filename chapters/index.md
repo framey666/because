@@ -8,6 +8,9 @@
 By {{ author }}
 { .book-byline }
 
+A one-hour read. You've sat in longer meetings about passwords.
+{ .book-caption }
+
 A famous band announces a surprise gig at a small venue. Four thousand fans see the announcement. So does somebody else.
 
 This is a short book about why we do the things we do for security, and how to tell whether they work. It's for anyone who has ended up looking after cyber risk without asking to, and for the security people who have to explain it to them.
