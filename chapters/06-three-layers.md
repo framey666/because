@@ -12,7 +12,7 @@ She read it properly. Under the company's name, in small type, it said *Partial 
 
 "Have we got one?" asked the finance manager.
 
-There was a pause. The venue took thousands of card payments a week, and had the name and address of everybody who had ever bought a ticket.
+Nobody answered. The venue took thousands of card payments a week, and had the name and address of everybody who had ever bought a ticket.
 
 "We've got a wall," said Blue.
 
@@ -38,7 +38,7 @@ Cyber Essentials is a scheme backed by the UK government. It asks for five thing
 
 You answer some questions, somebody senior signs to say it's all true, and an assessor marks them. It costs from £320 plus VAT for the smallest firms, and lasts a year. The questions are free to read, so you can see what you'd fail before you pay.[^2]
 
-With Cyber Essentials Plus, somebody from outside tests a sample of your computers to see whether it really is. Pay for it when a customer asks, or when being wrong would cost you more than the test.
+With Cyber Essentials Plus, somebody from outside tests a sample of your computers to see whether your answers are true. Pay for it when a customer asks, or when being wrong would cost you more than the test.
 
 Ellen started on the questions that afternoon. One asked whether every account was still needed. Of the scanner company's three logins, one had last been used on the day the scanners were installed. She switched it off. The cheapest login to protect is one you haven't got.
 
@@ -54,7 +54,7 @@ She read that twice. The fake page in the week of the gig had stolen one passwor
 
 She switched it on, and gave everybody until the end of the month to set it up. Most did it that day. The finance manager said they'd get round to it.
 
-That left the scanners, which had their own way in. It never asked for a second step, and the venue's alert only watched the front door. She moved both logins to the front door and shut the other one. It took four clicks and one very nervous phone call.
+That left the scanners, which had a side door of their own. It never asked for a second step, and the venue's alert only watched the main sign-in. She moved both logins to the main sign-in and shut the side door. It took four clicks and one very nervous phone call.
 
 ## Where the basics stop
 
@@ -92,8 +92,6 @@ Nobody had thought about it. The records showed that the stranger had opened the
 
 They wrote down what they'd checked and decided, because the law wants that too. Then Blue added a line to the card on the back of the duty phone, under *lock the account*: *What could they see? Start the clock.*
 
-Every Bond has an army of people behind the agent. One of them has to ring the people whose cars he borrowed.
-
 ## What this means for you
 
 | If you are a... | Then... |
@@ -118,7 +116,7 @@ Blue looked at Ellen. Ellen looked at the guard.
 "Don't look at me," said the guard. "I've given up lists."
 
 [^1]: Often ISO/IEC 27001, for deciding who owns each risk and why each control is there. The CIS Controls and CIS Benchmarks help with what to do first and how to set it up.
-[^2]: National Cyber Security Centre, [Cyber Essentials: Requirements for IT Infrastructure v3.3](https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf), April 2026. Prices and questions are from [IASME](https://iasme.co.uk/cyber-essentials/), which runs the scheme, as at December 2026. The 14 days apply to updates the supplier calls critical or high risk, or that score 7 or more on the CVSS v3 severity scale.
-[^3]: Usually. A fake page can ask for the code too. Passkeys and security keys are much harder to trick, because they only work on the real site. See the National Cyber Security Centre's [Recommended types of MFA](https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/recommended-types-of-mfa). MFA (multi-factor authentication) is the trade's name for a second step.
+[^2]: National Cyber Security Centre, [Cyber Essentials: Requirements for IT Infrastructure v3.3](https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf), April 2026. Prices and questions are from [IASME](https://iasme.co.uk/cyber-essentials/), which runs the scheme, as at December 2026. The 14 days apply to updates the supplier calls critical or high risk, that score 7 or more on the CVSS v3 severity scale, or that come with no details of how serious the problem is.
+[^3]: Usually. A fake page can ask for the code too. Passkeys and security keys (the guidance below calls them FIDO2) are much harder to trick, because they only work on the real site. See the National Cyber Security Centre's [Recommended types of MFA](https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/recommended-types-of-mfa). MFA (multi-factor authentication) is the trade's name for a second step.
 [^4]: PCI Security Standards Council, [FAQ 1319](https://www.pcisecuritystandards.org/faqs/1319/), on requirement 3.3.1.2 of PCI DSS, and [FAQ 1092](https://www.pcisecuritystandards.org/faqs/1092/), on businesses that hand all their card payments to somebody else.
-[^5]: UK GDPR, [Article 32](https://www.legislation.gov.uk/eur/2016/679/article/32) on security and [Article 33](https://www.legislation.gov.uk/eur/2016/679/article/33) on telling the regulator, which is the Information Commission (until 2026, the Information Commissioner's Office).
+[^5]: UK GDPR, [Article 32](https://www.legislation.gov.uk/eur/2016/679/article/32) on security and [Article 33](https://www.legislation.gov.uk/eur/2016/679/article/33) on telling the regulator, which is the Information Commission (until 30 September 2026, the Information Commissioner's Office).

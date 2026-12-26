@@ -34,7 +34,7 @@ In April 2026 the UK's AI Security Institute tested a model called Claude Mythos
 
 Now the small print, because this is a book about evidence. Nobody was defending the test network, so the institute couldn't say whether the model would beat a well-defended one. Nor did it say how long the model took.
 
-By December it had timed a newer model on a harder network, also undefended. The fastest run took five hours and eighteen minutes, and cost about fifty dollars.[^2]
+By December it had timed a newer model on a harder network, with better locks but still nobody watching. The fastest run took five hours and eighteen minutes, and cost about fifty dollars.[^2]
 
 That's hours, not minutes. The minutes are yours. AI shrinks the time you have to respond: if a whole attack fits inside a working day, noticing and stopping it must fit inside a small piece of one. That conclusion is mine, not the institute's. But no monthly check can do it, however neatly it's signed.
 
@@ -58,9 +58,9 @@ The obvious response is to make everyone hurry. Please don't. Hurry is what the 
 
 Blue was quick because the slow thinking had been done months before, by someone calm. The rule already said that a new payout account needs a second person, and why. Blue just had to ring Ellen.
 
-So decide early what gets blocked, who can block it, and that they won't be in trouble if they're wrong. Let machines do the watching, since they don't get bored, and keep people for the judgement.
+So decide early what gets blocked, who can block it, and that they won't be in trouble if they're wrong. Let machines do the watching, since they don't get bored.
 
-The institute's own advice in April was gloriously dull: install updates, control access, configure things properly, keep logs. Most of that is in Cyber Essentials, a UK scheme for getting the basics right, which we'll meet in Chapter 6. Every Bond has an army of people behind the agent, and somebody in it is doing the updates.
+The institute's own advice in April was gloriously dull: install updates, control access, configure things properly, and keep logs, which are a computer's diary of who did what. Most of that is in Cyber Essentials, a UK scheme for getting the basics right, which we'll meet in Chapter 6. Every Bond has an army of people behind the agent, and somebody in it is doing the updates.
 
 ## What this means for you
 

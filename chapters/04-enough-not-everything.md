@@ -24,7 +24,7 @@ With the second person, they guessed nine in ten would be caught. Blue thought o
 
 "Keep that one," said the finance manager.
 
-Then they tried the £48,000. It would help with whatever was left of the payout risk, so that's £3,000. A stranger with a staff login could also get at customers' details or wreck ticket sales. They guessed £80,000, once in five years, which is £16,000 a year. So the whole risk came to £19,000.
+Then they tried the company at £48,000. It would help with two things. The first was the £3,000 a year still left from the fake payout request. The second was a stranger using a staff login to get at customers' details or wreck ticket sales. They guessed that would cost £80,000, once in five years, which is £16,000 a year. Together, that's £19,000 a year.
 
 Blue crossed something out.
 
@@ -74,7 +74,7 @@ There are three places where the sum shouldn't have the last word.
 
 **When you don't have a choice.** The law and your contracts set a floor. If you take cards or keep customers' details, you're already standing on it, and Chapter 6 shows where it is. You can look for a cheaper way to meet it, but you can't use the sum to dig underneath.
 
-So enough isn't always cheap. Every Bond has an army of people behind the agent, and one of them signs off the Aston Martin. They don't order one for the canteen.
+So enough isn't always cheap. Somebody in Bond's army signs off the Aston Martin. They don't order one for the canteen.
 
 ## Say no in writing
 

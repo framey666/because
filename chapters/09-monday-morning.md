@@ -29,7 +29,7 @@ Then ask four questions.
 
 "Locked every night," said the guard, who had heard that sort of thing before. "Where's the key?"
 
-There was a pause.
+The T-shirt maker studied the ceiling.
 
 "On a hook," said the T-shirt maker. "Above the drawer."
 
@@ -49,9 +49,13 @@ The drawer was a sensible answer three years ago, when the laptop was the busine
 
 They fixed it standing up. The phone got a lock with a proper PIN. Ellen showed them how to find it, lock it or wipe it from the laptop. Then the guard put it back in the van, and the T-shirt maker had a go. Outside, the dashboard began to ring.
 
+"And if a burglar takes the whole drawer?" asked the guard.
+
+The T-shirt maker opened their mouth, then shut it again. So they set the laptop to copy itself online every night, and opened one design from the copy to make sure it came back.
+
 "And if I lose the phone, how do I get my codes?"
 
-Most services will give you a few backup codes for exactly that. They printed them on one sheet of paper.
+Most services will give you a few spare codes for exactly that. They printed them on one sheet of paper.
 
 "Keep that somewhere safe," said Ellen. "Not in the van."
 
@@ -61,14 +65,14 @@ The T-shirt maker thought about it. "I've got a drawer."
 
 Those are the only three endings. Pick one and write it down, so that next year's you doesn't have to guess. This was the new card:
 
-> **Lock the laptop and the backup codes in the drawer. Lock the phone.**
+> **Lock the laptop and the spare codes in the drawer. Lock the phone. Copy the laptop every night.**
 >
 > - Why: if either is stolen, I could lose the business and my customers' details.
 > - Whose job: mine.
-> - Last tried: today. Found the phone from the laptop. The key is still on the hook, so move it tonight.
+> - Last tried: today. Found the phone from the laptop, and opened a design from the copy. The key is still on the hook, so move it tonight.
 > - Look again: in six months, or when I get a new gadget.
 
-That's a reason, an owner, some evidence and a date. It took twenty minutes and one index card.
+That's a reason, an owner, some evidence and a date. It took half an hour and one index card.
 
 ## Then stop
 
@@ -78,7 +82,7 @@ Blue moved the pile.
 
 The quickest way to finish nothing is to start on everything. The venue's wall had begun with one dull rule about payouts, and it still had blanks on it. Do one, finish it, and put the next one in the diary.
 
-Every Bond has an army of people behind the agent. On most Mondays, one of them is just checking who's got the keys.
+On most Mondays, somebody behind Bond is just checking who's got the keys.
 
 ## What this means for you
 
