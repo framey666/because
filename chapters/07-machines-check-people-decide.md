@@ -2,7 +2,7 @@
 
 The machine's first act was to try to sack the guard.
 
-It took Ellen most of Tuesday to set up. Every night at three, a small program would compare the staff list with the login list and report any name that was only on the second. Then it would do the same for the settings on every computer.
+It took Ellen most of Tuesday to set up. Every night at three, a small program would compare the staff list with the login list and report any name that was only on the second. Then it would check every computer's settings against the ones they'd agreed.
 
 On Wednesday morning there were four names on the report.
 
@@ -79,7 +79,7 @@ Hundreds of people who ran Post Office branches in the UK were wrongly convicted
 
 So before a machine's answer counts against somebody, let them see the facts behind it, and give them a human who can overrule it. The guard got both by leaning over.
 
-The same goes for a machine with lovely manners. Blue had asked an AI assistant whether the venue's logins were in good order, and got four reassuring paragraphs.
+Be just as careful with a machine that has lovely manners. Blue had asked an AI assistant whether the venue's logins were in good order, and got four reassuring paragraphs.
 
 "Had it seen the logins?" asked Ellen.
 
