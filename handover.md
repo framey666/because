@@ -1,7 +1,7 @@
 # Because I Said So: project handover
 
 Subtitle: Cyber security assurance you can trace, measure and run at machine speed
-Status at 26 December 2026: spine, cold open and chapter order agreed. Chapters 1 to 8 merged, Chapter 9 drafted, the close still to write.
+Status at 26 December 2026: spine, cold open and chapter order agreed. Chapters 1 to 9 merged, the close drafted. The cold open is still only in this file.
 
 ## Suggested project instructions
 
@@ -49,11 +49,12 @@ Every chapter returns to the venue and ends with "what this means for you" by ro
 - 6: keep it sector-neutral, not defence. The three layers are the basics (Cyber Essentials, with Plus as the outside test), card data (PCI DSS) and personal data (UK GDPR). Say where Cyber Essentials stops: it doesn't require backups, alerts or a second person on payout changes.
 - 6 and 7: how the logins were beaten. The venue's sign-in system offered a second step, but it was switched off, so the password Ellen typed into the fake page was enough. Ellen switches it on in Chapter 6 with a deadline of the end of the month. The finance manager hasn't set theirs up when their login is used at 04:12 in Chapter 7. How that password got out stays unknown. Phishing-resistant sign-in (passkeys) is a footnote in Chapter 6.
 - 8: avoid vendor buzzwords, including the zero trust label in headings.
+- The close (chapters/10-the-first-chord.md) is set a year after the gig. The band is back, and the venue has passed Cyber Essentials Plus at the second go. The backup check says "we don't know", on purpose.
 - Running idea: every Bond has an army of people behind the agent.
 
 ## Analogies used
 
-One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, smoke alarm. 6, the van's MOT. 7, a dog that barks at burglar and postman alike. 8, how a corner shop protects its whisky. 9, clearing the loft one box at a time.
+One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, smoke alarm. 6, the van's MOT. 7, a dog that barks at burglar and postman alike. 8, how a corner shop protects its whisky. 9, clearing the loft one box at a time. The close, looking for the monster under the bed with a torch.
 
 ## Cold open (first draft)
 
