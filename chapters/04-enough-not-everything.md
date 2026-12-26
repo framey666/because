@@ -46,7 +46,7 @@ The expensive option is better. But it costs £46,500 more, and takes away only 
 
 So don't ask only whether a control is worth having. Ask what the next pound buys. The first few usually buy a lot. After that it gets expensive fast.
 
-Break-even is a limit, not a target. In 2002 two economists worked through the sums and found that, on their assumptions, it was never worth spending more than about 37% of the loss you expect.[^1] Don't frame that number, because other researchers have since found cases where it doesn't hold.[^2] Do keep the lesson: enough usually comes well before everything.
+Break-even is a limit, not a target. Enough usually comes well before everything.[^1]
 
 ## Costs that don't send an invoice
 
@@ -94,7 +94,8 @@ That's a "no" with a reason, an owner and a date. When the facts change, somebod
 
 | If you are a... | Then... |
 |---|---|
-| Bid manager | Don't offer everything. Say what you left out and why. It shows you understood the risk. |
+| Small business owner | You're the finance manager in this story, whether or not anyone told you. Do the two guesses and a sum before you sign a quote. If one bad day could close you, start there. |
+| Security professional | Explain it like this: "Nobody buys a £300 lock for a £200 bike. You buy the £20 one, and stop leaving the bike at the station overnight." |
 | Risk owner | Ask how much risk each option takes away, and what the next pound buys. Sign for what's left. |
 | Engineer | Check what you already own before you ask for more. The switch may be there, and off. |
 | Support team | Say when a control costs more time than it's worth. Nobody else can see that bill. |
@@ -106,5 +107,4 @@ By five o'clock the alert was switched on, and Blue had filled in the ringed gap
 
 "It's switched on," said the guard, who had once spent four years checking an empty room. "How do we know it works?"
 
-[^1]: Lawrence A. Gordon and Martin P. Loeb, [The Economics of Information Security Investment](https://doi.org/10.1145/581271.581274), *ACM Transactions on Information and System Security* 5(4), 2002, pages 438 to 457.
-[^2]: For example, Kjell Hausken, [Returns to information security investment](https://doi.org/10.1007/s10796-006-9011-6), *Information Systems Frontiers* 8, 2006, pages 338 to 349.
+[^1]: Two economists worked through the sums in 2002 and found that, on their assumptions, it was never worth spending more than about 37% of the loss you expect: Lawrence A. Gordon and Martin P. Loeb, [The Economics of Information Security Investment](https://doi.org/10.1145/581271.581274), *ACM Transactions on Information and System Security* 5(4), 2002, pages 438 to 457. Don't frame that number, because others have found cases where it doesn't hold. For example: Kjell Hausken, [Returns to information security investment](https://doi.org/10.1007/s10796-006-9011-6), *Information Systems Frontiers* 8, 2006, pages 338 to 349.

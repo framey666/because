@@ -19,6 +19,8 @@ Act as co-author and critical editor. Put flaws first: say what is wrong with a 
 
 - UK English, plain and punchy, with humour.
 - Write for small business owners, security professionals, risk owners, engineers, support teams and architects.
+- Two readers come first. Small business owners carry cyber risk without the time or experience to understand it, so they must be able to follow every page. Security professionals and other techies come for ways to explain it to them.
+- Explain a security term in plain words the first time it appears. Put detail only a specialist needs in a footnote.
 - Keep it short. The whole book should be readable in a couple of sittings.
 
 ## The argument
@@ -39,7 +41,8 @@ The spine is Threat > Risk > Requirement > Control > Implementation > Evidence >
 
 - Keep to the order, one-sentence point and size in the handover's chapter table.
 - Return to the venue from the cold open.
-- End with "what this means for you", by role.
+- End with "what this means for you", by role. Start with the small business owner: one thing they can do without a security team.
+- Give the security professional one everyday analogy to borrow, in their row of that table. Don't reuse one from another chapter.
 - Follow that chapter's entry in the handover's "Notes for chapters", if it has one.
 
 Running idea: every Bond has an army of people behind the agent.

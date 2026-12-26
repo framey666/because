@@ -1,7 +1,7 @@
 # Because I Said So: project handover
 
 Subtitle: Cyber security assurance you can trace, measure and run at machine speed
-Status at 23 December 2026: spine, cold open and chapter order agreed. No chapters drafted.
+Status at 26 December 2026: spine, cold open and chapter order agreed. Chapters 1 to 6 merged, Chapter 7 in review.
 
 ## Suggested project instructions
 
@@ -11,7 +11,8 @@ Act as co-author and critical editor. UK English, plain and punchy, with humour.
 
 - No reason, no control. No evidence, no assurance.
 - Assurance status should be derived from traceable facts, not typed in.
-- Readers: bid managers, risk owners, engineers, support teams and architects. Sector-agnostic.
+- Readers: small business owners, security professionals, risk owners, engineers, support teams and architects. Sector-agnostic.
+- It does two jobs. It helps small business owners understand risks they already carry, and it gives techies analogies for explaining those risks to everyone else.
 - Readable in a couple of sittings.
 
 ## Spine
@@ -39,7 +40,7 @@ Threat > Risk > Requirement > Control > Implementation > Evidence > Measurement,
 | Do | 9. Monday morning | Pick one control and ask why | Short |
 | Close | The first chord | The auditor asks again and gets an answer | Short |
 
-Every chapter returns to the venue and ends with "what this means for you" by role.
+Every chapter returns to the venue and ends with "what this means for you" by role, starting with the small business owner. The security professional's row is an analogy to borrow.
 
 ## Notes for chapters
 
@@ -48,6 +49,10 @@ Every chapter returns to the venue and ends with "what this means for you" by ro
 - 6: keep it sector-neutral, not defence. Govern with ISO/IEC 27001, prioritise with CIS Controls, configure with CIS Benchmarks.
 - 8: avoid vendor buzzwords, including the zero trust label in headings.
 - Running idea: every Bond has an army of people behind the agent.
+
+## Analogies used
+
+One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, torch. 6, the van. 7, smoke alarm.
 
 ## Cold open (first draft)
 

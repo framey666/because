@@ -14,7 +14,7 @@ The alert had gone out within a minute, to the number that had been in the setti
 
 "We have it", "it's on" and "it works" are three different claims. An invoice proves the first and a settings page proves the second. To prove the third, somebody has to try it.
 
-This doesn't only happen to small venues. In 2017 attackers spent 76 days inside the credit agency Equifax. The company had a device for inspecting traffic to the system they broke into. But a certificate the device relied on had expired in January 2016, and it was set up to let traffic through when it couldn't look inside. So it did, politely, for a year and a half. When someone finally renewed the certificate, the team spotted a suspicious request almost at once.[^1]
+This doesn't only happen to small venues. In 2017 attackers spent 76 days inside the credit agency Equifax. The company had a device for inspecting traffic to the system they broke into. But the device relied on a digital certificate, which is a sort of ID card for computers. The card had expired in January 2016, and the device was set up to let traffic through when it couldn't look inside. So it did, politely, for a year and a half. When someone finally renewed it, the team spotted a suspicious request almost at once.[^1]
 
 ## Soundcheck
 
@@ -62,7 +62,7 @@ A useful measure tells you whether the control is doing its job. For this one, t
 
 The first was nine minutes. Ellen went to find out the second, and came back looking less cheerful. The venue had 46 logins. The alert watched 43. The other three belonged to the company that ran the ticket scanners, and signed in another way.
 
-No amount of coffee would have shown that. A test tells you about the thing you tested. You also have to ask what you didn't test, which is why any claim that "all our checks passed" needs a second number after it.
+A test tells you about the thing you tested. You also have to ask what you didn't test, which is why any claim that "all our checks passed" needs a second number after it.
 
 ## A rule, not a sticker
 
@@ -92,7 +92,8 @@ That's where evidence is meant to end up: with the person carrying the risk, whi
 
 | If you are a... | Then... |
 |---|---|
-| Bid manager | Offer a live record instead of a folder of screenshots. If the evidence has to be written for the bid, the buyer is reading fiction. |
+| Small business owner | Test one thing this week. Get a file back from your backup and open it. If you can't, today is a much better day to find out than the day you need it. |
+| Security professional | Explain it like this: "Owning a torch isn't the same as switching it on and seeing light. Try it before the power cut. Then ask about the one in the car." |
 | Risk owner | Ask when it was last tried and what happened. Accept "we don't know" once. |
 | Engineer | Make the control complain when it can't do its job. Silence should never be the error message. |
 | Support team | Ask for a practice run, at an awkward hour. You want to find the button before you need it. |

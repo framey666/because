@@ -66,7 +66,8 @@ The institute's own advice in April was gloriously dull: install updates, contro
 
 | If you are a... | Then... |
 |---|---|
-| Bid manager | "Reviewed annually" is not a selling point for a risk that lands in an afternoon. Say how fast you notice and act. |
+| Small business owner | You can't watch a screen all day, so let your phone do it. Turn on whatever alerts your bank and email offer, and save your bank's fraud number before you need it. |
+| Security professional | Explain it like this: "A monthly bank statement tells you that you were robbed. A text when the card is used gives you a chance to stop it." |
 | Risk owner | Ask for the three clocks on your worst risk. If nobody knows the second, start there. |
 | Engineer | Make the safe action quick. Locking an account should take one step, not a ticket. |
 | Support team | Agree now what you can stop without asking. |

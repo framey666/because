@@ -26,9 +26,9 @@ It was still Thursday.
 
 ## A perfect record of nothing
 
-It's easy to blame the guard. Signing for tomorrow isn't great. But ask people to record something pointless every night and sooner or later they'll do it in batches. The list was the bigger problem, and the list belonged to nobody.
+Signing for tomorrow isn't great. But ask people to record something pointless every night and sooner or later they'll do it in batches. The list was the bigger problem, and the list belonged to nobody.
 
-Somebody once had a good reason for that book. There were servers in that room, and people who shouldn't touch them, and an air conditioner with a drink problem. The checks made sense. Then the servers left and took the reason with them. The control stayed behind, like a roadie nobody had told the tour was over.
+Somebody once had a good reason for that book. There were servers in that room, and people who shouldn't touch them, and an air conditioner with a drink problem. The checks made sense. Security people call a check like that a **control**: anything you do to stop something bad, or to notice when it happens. Then the servers left and took the reason with them. The control stayed behind, like a roadie nobody had told the tour was over.
 
 Two minutes a night for four years is about 49 hours spent guarding T-shirts. Worse, the book looked like good news. A report would have shown it in green, and the green would have been typed in by hand, one night in advance.
 
@@ -38,7 +38,7 @@ A control without a reason is waste. A control without a reason and with a perfe
 
 The same venue had another dull rule: a second person must approve any change to where the money goes. That one saved the gig.
 
-On paper, both rules would have earned a tick. The difference was on Blue's screen. The approval rule could answer three questions:
+The difference was on Blue's screen. The approval rule could answer three questions:
 
 1. Why do you exist?
 2. Who owns you?
@@ -46,11 +46,11 @@ On paper, both rules would have earned a tick. The difference was on Blue's scre
 
 The logbook couldn't answer any of them. Nor could anyone standing near it.
 
-So here is the first half of the idea this book runs on: **no reason, no control.** The second half is **no evidence, no assurance**, and the logbook fails that one too. It had plenty of ink and not one fact about a server.
+So here is the first half of the idea this book runs on: **no reason, no control.** The second half is **no evidence, no assurance**, where assurance means knowing that something works, not hoping. The logbook fails that one too. It had plenty of ink and not one fact about a server.
 
 ## Before you bin it
 
-It's tempting to throw the book away and feel modern. But the systems left the room, but they didn't stop existing. People who shouldn't touch them can still try, only now they don't have to get past the guard. The old risk didn't die. It moved house, and nobody updated the address.
+The systems left the room, but they didn't stop existing. People who shouldn't touch them can still try, only now they don't have to get past the guard. The risk had moved house, and nobody updated the address.
 
 So don't ask only "can we stop doing this?" Ask "what was this for, and what does that job now?" If nothing needs to, retire the control and write down why. If the answer is a long silence, you've found something far more useful than a logbook.
 
@@ -64,7 +64,8 @@ Reasons are rarely as tidy as one risk, one control. It's really a web, and Chap
 
 | If you are a... | Then... |
 |---|---|
-| Bid manager | Don't promise a control because it was in the last bid. Ask what it's for, or you may be selling a red book. |
+| Small business owner | Pick one thing you do or pay for "for security" and ask what it's for. If your IT company set it up, ask them. They should be able to tell you in a sentence. |
+| Security professional | Explain it like this: "You're still insuring the car you sold. You've never missed a payment, and the car you drive now isn't covered." |
 | Risk owner | Ask what happens if a control stops. If nobody knows, you don't have a control. You have a habit. |
 | Engineer | When a system goes, deal with every control that came with it. Leave none behind with the T-shirts. |
 | Support team | If you can't say why you're doing a check, ask. You're not being difficult. You're the first to notice. |

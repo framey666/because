@@ -26,7 +26,7 @@ Security standards look like rivals until you ask what each one is for. These th
 | Prioritise | What should we do first? | CIS Controls |
 | Configure | How exactly should it be set? | CIS Benchmarks |
 
-The stack is my arrangement, not something the standards ask for, and they overlap at the edges. You could put other standards in each slot. What matters is having an answer to all three questions, and knowing which one you've just been given.
+The stack is my arrangement, not something the standards ask for, and they overlap at the edges. What matters is having an answer to all three questions, and knowing which one you've just been given.
 
 Every Bond has an army of people behind the agent. M decides whether the mission is worth it, and answers for it afterwards. Somebody works out which three gadgets will fit in the car. Q makes sure the ejector seat is wired to the right button.
 
@@ -50,13 +50,13 @@ Ellen's name went on the card.
 
 ## Prioritise: what first?
 
-The CIS Controls are published by the Center for Internet Security, a non-profit. There are 18 of them, split into 153 smaller jobs called safeguards. Nobody can do 153 things first, so 56 are marked as the place to start, for organisations of any size.[^2]
+The CIS Controls are published by the Center for Internet Security, a non-profit. They break down into 153 smaller jobs. Nobody can do 153 things first, so 56 are marked as the place to start, for organisations of any size.[^2]
 
 Two of those 56 fitted Ellen's problem. Keep a list of every account. Switch off any that nobody has used for 45 days.
 
 One of the three logins had last been used on the day the scanners were installed. Ellen switched it off. No alert, no budget, no meeting. The cheapest login to protect is one you haven't got.
 
-That order is still somebody else's guess at your risks. It's a good guess, but they've never met you. Collecting logs is in the 56. Reviewing them for signs of trouble comes later. The venue's alert had jumped that queue, because a stranger had already spent a day inside Ellen's login. If you haven't got a reason like that, start with the 56.
+That order is still somebody else's guess at your risks. It's a good guess, but they've never met you. Keeping logs, the records of who did what, is in the 56. Reading them for signs of trouble comes later. The venue's alert had jumped that queue, because a stranger had already spent a day inside Ellen's login. If you haven't got a reason like that, start with the 56.
 
 ## Configure: how exactly?
 
@@ -82,13 +82,14 @@ Each layer can look perfect while the one below it is empty. The scanner company
 
 It fails the other way up, too. You can set every computer by the book and still have nobody who can say which ones matter.
 
-So take one real thing, such as a login, a laptop or a supplier, and follow it down. Who owns it, and what's the risk? What comes first? What is it actually set to? Then come back up. If the setting changed tonight, would the owner find out? At the venue, three logins turned up a missing owner, a dead account and a side door.
+So take one real thing, such as a login, a laptop or a supplier, and follow it down. Who owns it, and what's the risk? What comes first? What is it actually set to? Then come back up. If the setting changed tonight, would the owner find out?
 
 ## What this means for you
 
 | If you are a... | Then... |
 |---|---|
-| Bid manager | Work out which layer the question is about before you attach the certificate. Give the scope as well as the logo. |
+| Small business owner | Start with a list, not a certificate. Write down every account the business has and close the ones nobody uses. Ask your IT company which of the rest they look after. Don't assume. |
+| Security professional | Explain it like this: "Somebody decides who can drive the van. You fix the brakes before the radio. The handbook gives the tyre pressure. Being insured won't pump up the tyres." |
 | Risk owner | Ask to see the exceptions, not the score. Each needs a reason and a name, and some of the names will be yours. |
 | Engineer | Start from the benchmark, not a blank page. Test it somewhere that isn't the stage. |
 | Support team | When a secure setting stops people working, report it. Don't quietly switch it off. |
@@ -107,5 +108,5 @@ Blue looked at Ellen. Ellen looked at the guard.
 "Don't look at me," said the guard. "I've given up lists."
 
 [^1]: ISO/IEC 27001:2022, *Information security management systems: Requirements*, clause 6.1.3 and Annex A.
-[^2]: Center for Internet Security, [CIS Critical Security Controls Implementation Group 1](https://www.cisecurity.org/controls/implementation-groups/ig1). The figures are for version 8.1. The two safeguards are 5.1 and 5.3; collecting and reviewing logs are 8.2 and 8.11.
+[^2]: Center for Internet Security, [CIS Critical Security Controls Implementation Group 1](https://www.cisecurity.org/controls/implementation-groups/ig1). The figures are for version 8.1. The two jobs (CIS calls them safeguards) are 5.1 and 5.3; collecting and reviewing logs are 8.2 and 8.11.
 [^3]: Center for Internet Security, [CIS Benchmarks FAQ](https://www.cisecurity.org/cis-benchmarks/cis-benchmarks-faq). The Windows setting is "Interactive logon: Machine inactivity limit", 900 seconds or fewer.
