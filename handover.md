@@ -1,6 +1,6 @@
 # Because I Said So: project handover
 
-Subtitle: Cyber security assurance you can trace, measure and run at machine speed
+Subtitle: Why your security rules exist, and how to prove they work
 Status at 26 December 2026: spine, cold open and chapter order agreed. Every chapter is drafted, from the cold open to the close.
 
 ## Suggested project instructions
@@ -58,10 +58,20 @@ Every chapter after the cold open returns to the venue and ends with "what this 
 
 One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, smoke alarm. 6, the van's MOT. 7, a dog that barks at burglar and postman alike. 8, how a corner shop protects its whisky. 9, clearing the loft one box at a time. The close, looking for the monster under the bed with a torch.
 
+## Website
+
+The website is built from the chapter files with MkDocs Material, in the same style as the DCC Field Guide. It isn't published, and nothing in the repo publishes it.
+
+- To see it: `pip install -r requirements-docs.txt`, then `mkdocs serve`.
+- The subtitle comes from `site_description` in `mkdocs.yml`. If it changes, change it here and in CLAUDE.md too.
+- A new or renamed chapter also needs its line in the `nav` list in `mkdocs.yml`, and in `chapters/index.md` if the home page links to it.
+- Colours are plum with an amber accent. The drawings are in `chapters/assets/art/`, and are line art only: no photos, AI pictures or logos. Only the guitar is green.
+
 ## Open items
 
 - Names for characters and the heavy rock band (Ellen is settled, and is she/her; Blue's name is provisional, but their pronouns are settled as they/them).
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
 - Before publishing: recheck Cyber Essentials (v3.3, April 2026) and its prices, PCI DSS and the UK GDPR points in Chapter 6. Recheck the computer evidence rule in Chapter 7 too: the government was still considering it in October 2026.
+- Before publishing the website: author name and licence, neither of which it shows yet, then `site_url` in `mkdocs.yml`.
 - Kindle: pricing and format; open on GitHub from day one or later.
 - Check the licence on the Secure by Design repo before putting it on Kindle.

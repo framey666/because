@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="book-art-svg">
+  <!-- Because I Said So: Part 3 (Do). The duty phone, and one card with one tick. Hand-drawn line art.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--book-art-accent,#c8741a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--book-art-wash,#f3e3ea)}
+    .art-pf{fill:var(--book-art-paper,#fcf9f8)}
+    .art-af{fill:var(--book-art-accent,#c8741a)}
+    .art-if{fill:var(--book-art-ink,#4a1d3a)}
+    .art-gf{fill:var(--book-art-guitar,#3f9468)}
+  </style>
+  <circle class="art-wf" cx="120" cy="82" r="70"/>
+  <g transform="translate(88 84) rotate(-10)">
+  <path class="art-pf" d="M-19 -52 H19 A9 9 0 0 1 28 -43 V43 A9 9 0 0 1 19 52 H-19 A9 9 0 0 1 -28 43 V-43 A9 9 0 0 1 -19 -52 Z"/><path class="art-ln" d="M-19 -52 H19 A9 9 0 0 1 28 -43 V43 A9 9 0 0 1 19 52 H-19 A9 9 0 0 1 -28 43 V-43 A9 9 0 0 1 -19 -52 Z"/>
+  <path class="art-wf" d="M-19 -40 H19 A3 3 0 0 1 22 -37 V31 A3 3 0 0 1 19 34 H-19 A3 3 0 0 1 -22 31 V-37 A3 3 0 0 1 -19 -40 Z"/><path class="art-ln" d="M-19 -40 H19 A3 3 0 0 1 22 -37 V31 A3 3 0 0 1 19 34 H-19 A3 3 0 0 1 -22 31 V-37 A3 3 0 0 1 -19 -40 Z"/>
+  <path class="art-ln" d="M-6 -46 H6"/>
+  <circle class="art-if" cx="0" cy="43" r="3.5"/>
+  <path class="art-ln" d="M-13 6 q4 -3 4 -12 a9 9 0 0 1 18 0 q0 9 4 12 Z"/>
+  <path class="art-ln" d="M-3 11 q3 4 6 0"/>
+  </g>
+  <path class="art-ac" d="M40 60 q-10 14 -4 32 M28 52 q-15 22 -6 48 M128 40 q9 6 11 17 M138 30 q13 9 16 24"/>
+  <g transform="translate(172 100) rotate(7)">
+  <path class="art-pf" d="M-37 -34 H37 A3 3 0 0 1 40 -31 V35 A3 3 0 0 1 37 38 H-37 A3 3 0 0 1 -40 35 V-31 A3 3 0 0 1 -37 -34 Z"/><path class="art-ln" d="M-37 -34 H37 A3 3 0 0 1 40 -31 V35 A3 3 0 0 1 37 38 H-37 A3 3 0 0 1 -40 35 V-31 A3 3 0 0 1 -37 -34 Z"/>
+  <path class="art-fn" d="M-40 -18 H40"/>
+  <path class="art-ln" d="M-29 -9 H-20 A1 1 0 0 1 -19 -8 V1 A1 1 0 0 1 -20 2 H-29 A1 1 0 0 1 -30 1 V-8 A1 1 0 0 1 -29 -9 Z"/>
+  <path class="art-ln" d="M-29 12 H-20 A1 1 0 0 1 -19 13 V22 A1 1 0 0 1 -20 23 H-29 A1 1 0 0 1 -30 22 V13 A1 1 0 0 1 -29 12 Z"/>
+  <path class="art-fn" d="M-12 -3 H28 M-12 18 H18"/>
+  <path class="art-ac" d="M-28 -4 l4 5 l8 -11"/>
+  </g>
+</svg>

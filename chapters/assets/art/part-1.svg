@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="book-art-svg">
+  <!-- Because I Said So: Part 1 (Why). The server room logbook and a T-shirt. Hand-drawn line art.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--book-art-accent,#c8741a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--book-art-wash,#f3e3ea)}
+    .art-pf{fill:var(--book-art-paper,#fcf9f8)}
+    .art-af{fill:var(--book-art-accent,#c8741a)}
+    .art-if{fill:var(--book-art-ink,#4a1d3a)}
+    .art-gf{fill:var(--book-art-guitar,#3f9468)}
+  </style>
+  <circle class="art-wf" cx="120" cy="82" r="70"/>
+  <path class="art-ln" d="M120 14 a6 6 0 1 1 6 8 q-4 1 -5 6 L158 44 H84 L121 28"/>
+  <path class="art-pf" d="M96 38 L70 50 L60 78 L78 84 L84 74 V126 H158 V74 L164 84 L182 78 L172 50 L146 38 Q121 56 96 38 Z"/><path class="art-ln" d="M96 38 L70 50 L60 78 L78 84 L84 74 V126 H158 V74 L164 84 L182 78 L172 50 L146 38 Q121 56 96 38 Z"/>
+  <path class="art-pf" d="M120 146 C100 136 62 136 34 142 V92 C62 86 100 86 120 98 Z"/><path class="art-ln" d="M120 146 C100 136 62 136 34 142 V92 C62 86 100 86 120 98 Z"/>
+  <path class="art-pf" d="M120 146 C140 136 178 136 206 142 V92 C178 86 140 86 120 98 Z"/><path class="art-ln" d="M120 146 C140 136 178 136 206 142 V92 C178 86 140 86 120 98 Z"/>
+  <path class="art-fn" d="M46 104 Q68 100 92 104 M46 115 Q68 111 92 115 M46 126 Q68 122 92 126 M134 104 Q156 100 180 101 M134 115 Q156 111 180 112 M134 126 Q156 122 180 123"/>
+  <path class="art-ac" style="stroke-width:2" d="M98 103 l4 4 l7 -8 M98 114 l4 4 l7 -8 M98 125 l4 4 l7 -8 M185 100 l4 4 l7 -8 M185 111 l4 4 l7 -8 M185 122 l4 4 l7 -8"/>
+</svg>

@@ -1,6 +1,6 @@
 # Because I Said So
 
-A personal book on cyber security assurance: "Cyber security assurance you can trace, measure and run at machine speed".
+A personal book on cyber security assurance: "Why your security rules exist, and how to prove they work".
 
 Read [handover.md](handover.md) before working on content. It holds the chapter table, notes for chapters and the open items. This file holds the rules.
 

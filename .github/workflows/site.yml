@@ -1,0 +1,21 @@
+# Checks that the website still builds, so a broken link shows up before merge.
+# It only checks. Nothing here publishes the site, on merge or at any other time.
+
+name: Check website
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements-docs.txt
+      - run: mkdocs build --strict

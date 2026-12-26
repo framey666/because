@@ -1,0 +1,90 @@
+site_name: "Because I Said So"
+# The book's subtitle. This is the only place the website gets it from: it
+# fills the line under the title on the home page and the link previews.
+site_description: "Why your security rules exist, and how to prove they work"
+copyright: "A personal book, independent of any employer."
+# There is no site_url yet, because the book isn't published. Set it when it
+# is: link previews need it to find their picture (see overrides/main.html).
+#
+# The chapter files stay where they are (chapters/NN-slug.md). The home page,
+# stylesheet and drawings sit alongside them.
+docs_dir: chapters
+
+theme:
+  name: material
+  custom_dir: overrides
+  language: en
+  # No web fonts: the site makes no calls to anyone else.
+  font: false
+  logo: assets/art/logo.svg
+  favicon: assets/art/favicon.svg
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+  # Light and dark, following the reader's system setting, with a toggle.
+  # "custom" hands the colours to assets/css/site.css.
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+markdown_extensions:
+  - attr_list
+  - footnotes
+  # Lets the home page group Markdown inside a <div> for its layout.
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+# A broken link or a page missing from the menu is a warning, and the strict
+# build turns warnings into errors.
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    anchors: warn
+    unrecognized_links: warn
+
+hooks:
+  # Sets "# 1. The logbook" as a small label and a title, marks the
+  # "What this means for you" tables, and fills in the subtitle.
+  - hooks/book_pages.py
+  # Inlines the line drawings (assets/art/) so they follow light and dark
+  # mode, and adds an opener above the first chapter of each Part.
+  - hooks/artwork.py
+
+extra_css:
+  - assets/css/site.css
+
+nav:
+  - Home: index.md
+  - Opening:
+      - "The surprise gig": 00-the-surprise-gig.md
+  - "Part 1: Why":
+      - "1. The logbook": 01-the-logbook.md
+      - "2. Minutes, not months": 02-minutes-not-months.md
+  - "Part 2: How":
+      - "3. Pull the thread": 03-pull-the-thread.md
+      - "4. Enough, not everything": 04-enough-not-everything.md
+      - "5. Prove it": 05-prove-it.md
+      - "6. Three layers": 06-three-layers.md
+  - "Part 3: Do":
+      - "7. Machines check, people decide": 07-machines-check-people-decide.md
+      - "8. Make them work for it": 08-make-them-work-for-it.md
+      - "9. Monday morning": 09-monday-morning.md
+  - Close:
+      - "The first chord": 10-the-first-chord.md

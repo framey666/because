@@ -1,0 +1,2 @@
+# Only needed to build the website. Not needed to read the book.
+mkdocs-material==9.5.50

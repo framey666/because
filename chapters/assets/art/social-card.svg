@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" class="book-art-svg">
+  <!-- Because I Said So: link preview card. Hand-drawn line art.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--book-art-accent,#c8741a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--book-art-wash,#f3e3ea)}
+    .art-pf{fill:var(--book-art-paper,#fcf9f8)}
+    .art-af{fill:var(--book-art-accent,#c8741a)}
+    .art-if{fill:var(--book-art-ink,#4a1d3a)}
+    .art-gf{fill:var(--book-art-guitar,#3f9468)}
+  </style>
+  <rect width="1200" height="630" style="fill:#fcf9f8"/>
+  <rect width="1200" height="16" style="fill:#4a1d3a"/>
+  <text x="70" y="136" style="fill:#25171f;font-family:Georgia,'Iowan Old Style',serif;font-weight:700;font-size:84px">Because I Said So</text>
+  <rect x="72" y="166" width="90" height="6" rx="3" style="fill:#c8741a"/>
+  <g transform="translate(30 214) scale(.95)">
+  <path class="art-wf" d="M994 34 L1026 34 L1106 348 H914 Z"/>
+  <path class="art-ln" d="M0 388 H872"/>
+  <path class="art-ln" d="M872 388 V348 H1200"/>
+  <path class="art-fn" d="M872 360 H1200 M900 360 V388 M960 360 V388 M1020 360 V388 M1080 360 V388 M1140 360 V388"/>
+  <path class="art-fn" d="M872 388 H1200"/>
+  <path class="art-fn" d="M850 16 H1200 M850 28 H1200 M856 28 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12 l12 -12 l12 12"/>
+  <path class="art-pf" d="M890 26 H910 L915 44 H885 Z"/><path class="art-ln" d="M890 26 H910 L915 44 H885 Z"/>
+  <path class="art-pf" d="M1000 26 H1020 L1025 44 H995 Z"/><path class="art-ln" d="M1000 26 H1020 L1025 44 H995 Z"/>
+  <path class="art-pf" d="M1110 26 H1130 L1135 44 H1105 Z"/><path class="art-ln" d="M1110 26 H1130 L1135 44 H1105 Z"/>
+  <g transform="translate(90 112) rotate(-4)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-30 -8 H14 V24 H-30 Z"/><path class="art-ln" d="M-30 -8 H14 V24 H-30 Z"/>
+  <path class="art-ln" d="M-30 -8 L-8 10 L14 -8"/>
+  <path class="art-ac" d="M32 -14 V14 a9 9 0 0 1 -18 0 l0 -3 l6 6"/>
+  </g>
+  <g transform="translate(204 196) rotate(3)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-26 20 a14 5 0 0 1 28 0 v6 a14 5 0 0 1 -28 0 Z"/><path class="art-ln" d="M-26 20 a14 5 0 0 1 28 0 v6 a14 5 0 0 1 -28 0 Z"/>
+  <path class="art-pf" d="M-26 12 a14 5 0 0 1 28 0 v6 a14 5 0 0 1 -28 0 Z"/><path class="art-ln" d="M-26 12 a14 5 0 0 1 28 0 v6 a14 5 0 0 1 -28 0 Z"/>
+  <path class="art-pf" d="M-26 4 a14 5 0 0 1 28 0 v6 a14 5 0 0 1 -28 0 Z"/><path class="art-ln" d="M-26 4 a14 5 0 0 1 28 0 v6 a14 5 0 0 1 -28 0 Z"/>
+  <path class="art-pf" d="M6 20 a12 5 0 0 1 24 0 v6 a12 5 0 0 1 -24 0 Z"/><path class="art-ln" d="M6 20 a12 5 0 0 1 24 0 v6 a12 5 0 0 1 -24 0 Z"/>
+  <path class="art-ac" d="M18 -8 V8 M12 3 l6 6 l6 -6"/>
+  </g>
+  <g transform="translate(318 104) rotate(-2)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-ln" d="M-32 -4 H32 M-32 8 H18"/>
+  <path class="art-ac" d="M-32 22 H24"/>
+  </g>
+  <g transform="translate(432 190) rotate(3)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-29 30 v-4 a13 13 0 0 1 26 0 v4 Z"/><path class="art-ln" d="M-29 30 v-4 a13 13 0 0 1 26 0 v4 Z"/>
+  <circle class="art-pf" cx="-16" cy="2" r="7.5"/>
+  <circle class="art-ln" cx="-16" cy="2" r="7.5"/>
+  <path class="art-pf" d="M3 30 v-4 a13 13 0 0 1 26 0 v4 Z"/><path class="art-ln" d="M3 30 v-4 a13 13 0 0 1 26 0 v4 Z"/>
+  <circle class="art-pf" cx="16" cy="2" r="7.5"/>
+  <circle class="art-ln" cx="16" cy="2" r="7.5"/>
+  </g>
+  <g transform="translate(546 100) rotate(-3)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-29 -10 H29 A3 3 0 0 1 32 -7 V21 A3 3 0 0 1 29 24 H-29 A3 3 0 0 1 -32 21 V-7 A3 3 0 0 1 -29 -10 Z"/><path class="art-ln" d="M-29 -10 H29 A3 3 0 0 1 32 -7 V21 A3 3 0 0 1 29 24 H-29 A3 3 0 0 1 -32 21 V-7 A3 3 0 0 1 -29 -10 Z"/>
+  <path class="art-ln" d="M-10 32 H10 M0 24 V32"/>
+  <path class="art-ac" d="M-10 7 l7 7 l14 -14"/>
+  </g>
+  <g transform="translate(660 186) rotate(4)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-18 -11 H18 V28 l-6 -5 l-6 5 l-6 -5 l-6 5 l-6 -5 l-6 5 Z"/><path class="art-ln" d="M-18 -11 H18 V28 l-6 -5 l-6 5 l-6 -5 l-6 5 l-6 -5 l-6 5 Z"/>
+  <path class="art-fn" d="M-10 -2 H10 M-10 6 H10"/>
+  <path class="art-ac" d="M-10 14 H4"/>
+  </g>
+  <g transform="translate(766 96) rotate(-3)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-28 24 a28 28 0 0 1 56 0 Z"/><path class="art-ln" d="M-28 24 a28 28 0 0 1 56 0 Z"/>
+  <path class="art-fn" d="M-19 21 l3 -1 M-11 7 l2 3 M11 7 l-2 3 M19 21 l-3 -1"/>
+  <path class="art-ac" d="M0 24 L13 8"/>
+  <circle class="art-if" cx="0" cy="24" r="3.5"/>
+  </g>
+  <path class="art-ac" style="stroke-width:1.2;opacity:.6" d="M88 81 Q202 87 316 73"/>
+  <path class="art-ac" style="stroke-width:1.2;opacity:.6" d="M206 165 Q320 172 434 159"/>
+  <path class="art-ac" style="stroke-width:1.2;opacity:.6" d="M316 73 Q430 81 544 69"/>
+  <path class="art-ac" style="stroke-width:1.2;opacity:.6" d="M434 159 Q548 167 662 155"/>
+  <path class="art-ac" style="stroke-width:1.2;opacity:.6" d="M544 69 Q654 77 764 65"/>
+  <path class="art-pf" d="M300 322 H560 V330 H300 Z"/><path class="art-ln" d="M300 322 H560 V330 H300 Z"/>
+  <path class="art-ln" d="M314 330 V388 M546 330 V388"/>
+  <path class="art-af" d="M322 322 V312 H396 V322 Z"/><path class="art-ln" d="M322 322 V312 H396 V322 Z"/>
+  <path class="art-fn" d="M326 317 H394"/>
+  <path class="art-pf" d="M334 312 V304 H388 V312 Z"/><path class="art-ln" d="M334 312 V304 H388 V312 Z"/>
+  <path class="art-pf" d="M432 322 V314 H508 V322 Z"/><path class="art-ln" d="M432 322 V314 H508 V322 Z"/>
+  <path class="art-wf" d="M432 314 L446 278 H520 L508 314 Z"/><path class="art-ln" d="M432 314 L446 278 H520 L508 314 Z"/>
+  <path class="art-pf" d="M529 296 H538 A3 3 0 0 1 541 299 V319 A3 3 0 0 1 538 322 H529 A3 3 0 0 1 526 319 V299 A3 3 0 0 1 529 296 Z"/><path class="art-ln" d="M529 296 H538 A3 3 0 0 1 541 299 V319 A3 3 0 0 1 538 322 H529 A3 3 0 0 1 526 319 V299 A3 3 0 0 1 529 296 Z"/>
+  <path class="art-ac" style="stroke-width:1.8" d="M548 296 q6 6 0 12 M554 291 q11 11 0 22"/>
+  <circle class="art-wf" cx="44" cy="366" r="22"/>
+  <circle class="art-ln" cx="44" cy="366" r="22"/>
+  <path class="art-ac" style="stroke-width:1.8" d="M24 359 Q44 342 62 377 M22 369 Q42 353 55 385 M26 379 Q44 364 46 388 M42 344 Q59 355 66 368"/>
+  <path class="art-ac" d="M30 349 C10 300 60 240 40 180 C30 130 60 90 88 81"/>
+  <path class="art-ac" d="M88 81 Q147 139 206 165"/>
+  <path class="art-ac" d="M206 165 Q261 135 316 73"/>
+  <path class="art-ac" d="M316 73 Q375 132 434 159"/>
+  <path class="art-ac" d="M434 159 Q489 130 544 69"/>
+  <path class="art-ac" d="M544 69 Q603 128 662 155"/>
+  <path class="art-ac" d="M662 155 Q713 126 764 65"/>
+  <circle class="art-af" cx="88" cy="81" r="5.5"/>
+  <circle class="art-af" cx="206" cy="165" r="5.5"/>
+  <circle class="art-af" cx="316" cy="73" r="5.5"/>
+  <circle class="art-af" cx="434" cy="159" r="5.5"/>
+  <circle class="art-af" cx="544" cy="69" r="5.5"/>
+  <circle class="art-af" cx="662" cy="155" r="5.5"/>
+  <circle class="art-af" cx="764" cy="65" r="5.5"/>
+  <g transform="translate(1010 222)">
+  <path class="art-ln" d="M-26 112 L-40 126 M26 112 L40 126 M0 108 V126"/>
+  <path class="art-pf" d="M-7 20 V-106 H7 V20 Z"/><path class="art-ln" d="M-7 20 V-106 H7 V20 Z"/>
+  <path class="art-pf" d="M-7 -106 L-12 -114 L-10 -146 Q0 -152 10 -146 L12 -114 L7 -106 Z"/><path class="art-ln" d="M-7 -106 L-12 -114 L-10 -146 Q0 -152 10 -146 L12 -114 L7 -106 Z"/>
+  <circle class="art-if" cx="-17" cy="-139" r="2.8"/>
+  <circle class="art-if" cx="-17" cy="-128" r="2.8"/>
+  <circle class="art-if" cx="-17" cy="-117" r="2.8"/>
+  <circle class="art-if" cx="17" cy="-139" r="2.8"/>
+  <circle class="art-if" cx="17" cy="-128" r="2.8"/>
+  <circle class="art-if" cx="17" cy="-117" r="2.8"/>
+  <path class="art-fn" d="M-7 -94 H7 M-7 -80 H7 M-7 -67 H7 M-7 -55 H7 M-7 -44 H7 M-7 -34 H7 M-7 -25 H7 M-7 -17 H7"/>
+  <path class="art-gf" d="M-8 8 C-13 8 -19 2 -25 -14 C-29 -24 -42 -19 -42 -4 C-42 14 -30 22 -31 38 C-32 54 -50 62 -48 84 C-46 108 -22 116 0 114 C24 116 48 106 47 82 C46 62 31 54 30 38 C29 24 38 16 37 4 C36 -9 27 -10 22 -2 C18 6 14 10 8 8 Z"/><path class="art-ln" d="M-8 8 C-13 8 -19 2 -25 -14 C-29 -24 -42 -19 -42 -4 C-42 14 -30 22 -31 38 C-32 54 -50 62 -48 84 C-46 108 -22 116 0 114 C24 116 48 106 47 82 C46 62 31 54 30 38 C29 24 38 16 37 4 C36 -9 27 -10 22 -2 C18 6 14 10 8 8 Z"/>
+  <path class="art-pf" d="M-14 14 C-24 26 -20 42 -22 56 C-20 74 8 72 20 88 C30 92 34 84 28 74 C20 60 20 50 20 36 C22 24 18 16 10 16 Z"/>
+  <path class="art-pf" d="M-7 8 V24 H7 V8 Z"/><path class="art-ln" d="M-7 8 V24 H7 V8 Z"/>
+  <path class="art-ln" style="stroke-width:5" d="M-11 36 H11 M-11 50 H11 M-10 66 L10 62"/>
+  <path class="art-ln" style="stroke-width:4" d="M-13 82 H13"/>
+  <path class="art-fn" d="M-3 -106 V82 M0 -106 V82 M3 -106 V82"/>
+  <circle class="art-if" cx="23" cy="72" r="2.6"/>
+  <circle class="art-if" cx="28" cy="82" r="2.6"/>
+  </g>
+  <path class="art-pf" d="M1101 258 H1175 A5 5 0 0 1 1180 263 V343 A5 5 0 0 1 1175 348 H1101 A5 5 0 0 1 1096 343 V263 A5 5 0 0 1 1101 258 Z"/><path class="art-ln" d="M1101 258 H1175 A5 5 0 0 1 1180 263 V343 A5 5 0 0 1 1175 348 H1101 A5 5 0 0 1 1096 343 V263 A5 5 0 0 1 1101 258 Z"/>
+  <path class="art-ln" d="M1096 276 H1180"/>
+  <circle class="art-if" cx="1108" cy="267" r="2.6"/>
+  <circle class="art-if" cx="1119" cy="267" r="2.6"/>
+  <circle class="art-if" cx="1130" cy="267" r="2.6"/>
+  <circle class="art-af" cx="1168" cy="267" r="3.2"/>
+  <path class="art-wf" d="M1106 283 H1170 A3 3 0 0 1 1173 286 V338 A3 3 0 0 1 1170 341 H1106 A3 3 0 0 1 1103 338 V286 A3 3 0 0 1 1106 283 Z"/>
+  <path class="art-fn" d="M1111 283 V341 M1119 283 V341 M1127 283 V341 M1135 283 V341 M1143 283 V341 M1151 283 V341 M1159 283 V341 M1167 283 V341"/>
+  <path class="art-ln" style="stroke-width:1.8" d="M1106 283 H1170 A3 3 0 0 1 1173 286 V338 A3 3 0 0 1 1170 341 H1106 A3 3 0 0 1 1103 338 V286 A3 3 0 0 1 1106 283 Z"/>
+  <path class="art-ac" d="M764 65 C840 90 846 200 836 290 C830 340 900 330 930 342 C985 360 1068 350 1052 316"/>
+  <circle class="art-af" cx="1052" cy="316" r="4.5"/>
+  </g>
+</svg>
