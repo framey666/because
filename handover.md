@@ -46,13 +46,13 @@ Every chapter returns to the venue and ends with "what this means for you" by ro
 
 - 1: an auditor asks why there is a paper logbook for a server room that no longer exists.
 - 2: cite the AI Security Institute evaluation of Claude Mythos Preview (13 April 2026), not vendor commentary.
-- 6: keep it sector-neutral, not defence. Govern with ISO/IEC 27001, prioritise with CIS Controls, configure with CIS Benchmarks.
+- 6: keep it sector-neutral, not defence. The three layers are the basics (Cyber Essentials, with Plus as the outside test), card data (PCI DSS) and personal data (UK GDPR). Say where Cyber Essentials stops: it doesn't require backups, alerts or a second person on payout changes.
 - 8: avoid vendor buzzwords, including the zero trust label in headings.
 - Running idea: every Bond has an army of people behind the agent.
 
 ## Analogies used
 
-One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, smoke alarm. 6, the van. 7, a dog that barks at burglar and postman alike.
+One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, smoke alarm. 6, the van's MOT. 7, a dog that barks at burglar and postman alike. 8, how a corner shop protects its whisky.
 
 ## Cold open (first draft)
 
@@ -83,5 +83,6 @@ Nobody cheered for the dual approval rule. Nobody ever does. That's rather the p
 - Names for characters and the heavy rock band (Ellen is settled; Blue's name is provisional, but their pronouns are settled as they/them).
 - Later chapter: why sign-in protection failed, and phishing-resistant MFA.
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
+- Before publishing: recheck Cyber Essentials (v3.3, April 2026) and its prices, PCI DSS and the UK GDPR points in Chapter 6.
 - Kindle: pricing and format; open on GitHub from day one or later.
 - Check the licence on the Secure by Design repo before putting it on Kindle.

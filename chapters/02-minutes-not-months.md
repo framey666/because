@@ -60,7 +60,7 @@ Blue was quick because the slow thinking had been done months before, by someone
 
 So decide early what gets blocked, who can block it, and that they won't be in trouble if they're wrong. Let machines do the watching, since they don't get bored, and keep people for the judgement.
 
-The institute's own advice in April was gloriously dull: install updates, control access, configure things properly, keep logs. Every Bond has an army of people behind the agent, and somebody in it is doing the updates.
+The institute's own advice in April was gloriously dull: install updates, control access, configure things properly, keep logs. Most of that is in Cyber Essentials, a UK scheme for getting the basics right, which we'll meet in Chapter 6. Every Bond has an army of people behind the agent, and somebody in it is doing the updates.
 
 ## What this means for you
 

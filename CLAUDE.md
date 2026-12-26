@@ -54,7 +54,8 @@ Ellen works in the box office. Blue, the duty manager, is a provisional name. Bl
 ## Sources
 
 - Chapter 2 cites the AI Security Institute evaluation of Claude Mythos Preview (13 April 2026), not vendor commentary.
-- Chapter 6 uses ISO/IEC 27001 to govern, CIS Controls to prioritise and CIS Benchmarks to configure.
+- Chapter 6 uses Cyber Essentials for the basics, with Cyber Essentials Plus as the outside test. PCI DSS covers card data and UK GDPR covers personal data, because the businesses in the book handle both. ISO/IEC 27001 and the CIS standards get a footnote only.
+- Cyber Essentials changes most years. Check the current requirements and prices at source before quoting them.
 
 ## Keeping this current
 
