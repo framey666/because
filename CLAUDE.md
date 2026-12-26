@@ -2,7 +2,7 @@
 
 A personal book on cyber security assurance: "Cyber security assurance you can trace, measure and run at machine speed".
 
-Read [handover.md](handover.md) before working on content. It holds the chapter table, the cold open draft and the open items. This file holds the rules.
+Read [handover.md](handover.md) before working on content. It holds the chapter table, notes for chapters and the open items. This file holds the rules.
 
 ## Role
 
@@ -38,6 +38,8 @@ The spine is Threat > Risk > Requirement > Control > Implementation > Evidence >
 - It is really a web, with many threats to many controls. Say so early.
 
 ## Every chapter
+
+The cold open (chapters/00-the-surprise-gig.md) is a story only, so just the first rule applies to it.
 
 - Keep to the order, one-sentence point and size in the handover's chapter table.
 - Return to the venue from the cold open.

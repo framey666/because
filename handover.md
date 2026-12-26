@@ -1,7 +1,7 @@
 # Because I Said So: project handover
 
 Subtitle: Cyber security assurance you can trace, measure and run at machine speed
-Status at 26 December 2026: spine, cold open and chapter order agreed. Chapters 1 to 9 merged, the close drafted. The cold open is still only in this file.
+Status at 26 December 2026: spine, cold open and chapter order agreed. Every chapter is drafted, from the cold open to the close.
 
 ## Suggested project instructions
 
@@ -40,10 +40,11 @@ Threat > Risk > Requirement > Control > Implementation > Evidence > Measurement,
 | Do | 9. Monday morning | Pick one control and ask why | Short |
 | Close | The first chord | The auditor asks again and gets an answer | Short |
 
-Every chapter returns to the venue and ends with "what this means for you" by role, starting with the small business owner. The security professional's row is an analogy to borrow.
+Every chapter after the cold open returns to the venue and ends with "what this means for you" by role, starting with the small business owner. The security professional's row is an analogy to borrow.
 
 ## Notes for chapters
 
+- The cold open (chapters/00-the-surprise-gig.md) is a story only, with no "what this means for you" table. Chapter 2's timeline and the last scene of the close repeat its times and details, so change them together.
 - 1: an auditor asks why there is a paper logbook for a server room that no longer exists.
 - 2: cite the AI Security Institute evaluation of Claude Mythos Preview (13 April 2026), not vendor commentary.
 - 6: keep it sector-neutral, not defence. The three layers are the basics (Cyber Essentials, with Plus as the outside test), card data (PCI DSS) and personal data (UK GDPR). Say where Cyber Essentials stops: it doesn't require backups, alerts or a second person on payout changes.
@@ -55,30 +56,6 @@ Every chapter returns to the venue and ends with "what this means for you" by ro
 ## Analogies used
 
 One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, smoke alarm. 6, the van's MOT. 7, a dog that barks at burglar and postman alike. 8, how a corner shop protects its whisky. 9, clearing the loft one box at a time. The close, looking for the monster under the bed with a torch.
-
-## Cold open (first draft)
-
-At nine on Tuesday morning, the venue announced the gig nobody was supposed to know about. A surprise homecoming show, one night only. The band hadn't played a room this small since they were teenagers, and all four thousand tickets were gone by half past nine.
-
-Somewhere else, a machine read everything the venue had just published about itself: the press release, the staff page, the box office manager's proud little post. It took about forty seconds. Then it started writing.
-
-By Wednesday afternoon, Ellen in the box office had an email from the tour manager. Friendly, rushed, all the right in-jokes about the rider. Could she check the revised guest list before tomorrow? Just sign in here.
-
-Ellen signed in. Of course she did. Everything that week was urgent, and this looked exactly like Wednesday.
-
-The attacker didn't touch a thing. Not yet.
-
-On Thursday night, doors opened at seven and the queue went round the block. At ten past eight, a request landed with Blue, the duty manager: new payout account for tonight's takings, raised by Ellen, please approve.
-
-Blue was halfway through a pizza with eleven things on fire, and very nearly approved it. Everything was urgent, so urgency was no warning at all. But the approval screen said why the rule existed, who owned it, and when it had last caught something.
-
-So Blue rang Ellen.
-
-She was on the door. She hadn't sent anything.
-
-By half past eight the account was locked and the takings were safe, and four thousand people had no idea. Then the lights went down, and the lead guitarist's famous green Fender Stratocaster crunched out a power chord that rattled the pint glasses in the back row.
-
-Nobody cheered for the dual approval rule. Nobody ever does. That's rather the point of this book.
 
 ## Open items
 
