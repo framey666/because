@@ -34,7 +34,7 @@ In April 2026 the UK's AI Security Institute tested a model called Claude Mythos
 
 Now the small print, because this is a book about evidence. Nobody was defending the test network, so the institute couldn't say whether the model would beat a well-defended one. Nor did it say how long the model took.
 
-By December it had timed a newer model on a harder network, also undefended. The fastest run took five hours and eighteen minutes, and cost about fifty dollars.[^2]
+By December it had timed a newer model on a harder network, with better locks but still nobody watching. The fastest run took five hours and eighteen minutes, and cost about fifty dollars.[^2]
 
 That's hours, not minutes. The minutes are yours. AI shrinks the time you have to respond: if a whole attack fits inside a working day, noticing and stopping it must fit inside a small piece of one. That conclusion is mine, not the institute's. But no monthly check can do it, however neatly it's signed.
 
