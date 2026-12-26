@@ -2,7 +2,7 @@
 
 The machine's first act was to try to sack the guard.
 
-It took Ellen most of Tuesday to set up. Every night at three, a small program would compare the staff list with the login list and report any name that was only on the second. Then it would compare every computer's settings with the ones they'd chosen. The guard watched with professional interest.
+It took Ellen most of Tuesday to set up. Every night at three, a small program would compare the staff list with the login list and report any name that was only on the second. Then it would compare every computer's settings with the ones they'd chosen.
 
 On Wednesday morning there were four names on the report.
 
@@ -35,7 +35,7 @@ A check can tell you that two things don't match. It can't tell you what that me
 
 Blue removed the supervisor. Ellen gave the machine two more lists: the security firm's people, and suppliers' logins with a named owner. The stage screen had never come up at all, because its exception was already written down. On Thursday the report was empty.
 
-That's the best use of a person's judgement. You spend it once, write down the reason, and the machine applies it every night from then on. If the same question comes back every morning, nobody has really decided it.
+That's judgement well spent. You decide once, write down the reason, and the machine applies it every night. If the same question comes back every morning, nobody has really decided it.
 
 It matters because attention runs out. Send Blue 40 things a day to approve and by Friday Blue will approve all 40, including the one from the attacker. A person who always says yes is a slow machine with a pension.
 
@@ -45,7 +45,7 @@ So keep the pile small, and count how often somebody says no. If it's never, eit
 
 "Fine," said Blue. "But if it sees something odd at four in the morning, I'd like it to do more than write a report."
 
-That was fair. Blue's best time for locking an account was three minutes, and that was awake, with the card on the back of the phone.
+That was fair. Blue's best time for locking an account was three minutes, and that was awake.
 
 So they asked two questions about each thing the machine might do. What does it cost if it's wrong? And can we undo it?
 
@@ -89,7 +89,7 @@ Blue had also asked an AI assistant whether the venue's logins were in good orde
 
 It hadn't. That's a green sticker with better grammar.
 
-AI can be a real help here. It can read a long report, suggest a rule or point at something strange. But give the checking itself to something that follows a written rule and shows which facts it used, so that anyone can run it again and get the same answer. Treat what the AI tells you as a tip, and go and look.
+AI is good at reading a long report, suggesting a rule or pointing at something strange. Treat what it says as a tip, and go and look. Give the checking itself to something that follows a written rule and shows which facts it used, so that anyone can run it again and get the same answer.
 
 ## What this means for you
 
@@ -113,7 +113,7 @@ By nine they were standing at the wall, looking at their own handwriting. *Look 
 
 "Do you want the round-the-clock company?" asked Blue.
 
-The machine couldn't answer that one. The finance manager thought about it for some time.
+The machine couldn't answer that one. The finance manager took a while.
 
 "Not yet," they said. "First I want to know what they'd have done next."
 
