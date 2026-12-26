@@ -74,7 +74,7 @@ The website is built from the chapter files with MkDocs Material, in the same st
 
 - Names for characters and the heavy rock band (Ellen is settled, and is she/her; Blue's name is provisional, but their pronouns are settled as they/them).
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
-- Before publishing: recheck Cyber Essentials (v3.3, April 2026) and its prices, PCI DSS and the UK GDPR points in Chapter 6. Recheck the computer evidence rule in Chapter 7 too: the government was still considering it in October 2026.
+- Before publishing: recheck Cyber Essentials (v3.3, April 2026), its prices and the discount in the Chapter 6 footnote (it ends on 31 March 2027), PCI DSS and the UK GDPR points in Chapter 6. Recheck the computer evidence rule in Chapter 7 too: the government was still considering it in October 2026.
 - When to publish the website. It needs `site_url` set in `mkdocs.yml` first.
 - Kindle: pricing and format; open on GitHub from day one or later.
 - Check the licence on the Secure by Design repo before putting it on Kindle.

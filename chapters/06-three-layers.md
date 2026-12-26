@@ -4,7 +4,7 @@ Ellen had asked the scanner company one question: if somebody stole one of your 
 
 The reply was a certificate. It said *Cyber Essentials*, and it had a tick on it.
 
-She read it properly. Under the company's name, in small type, it said what the certificate covered: head office. The support desk, which held the three logins, wasn't in it.
+She read it properly. Under the company's name, in small type, it said *Partial organisation*. The certificate covered head office. The support desk, which held the three logins, wasn't in it.
 
 "Are they lying?" asked Blue.
 
@@ -36,7 +36,7 @@ Cyber Essentials is a scheme backed by the UK government. It asks for five thing
 4. **Access.** Give logins only to people who need them. Ask for a second step, such as a code on a phone, wherever a cloud service offers one.
 5. **Malware protection.** Stop harmful software from running.
 
-You answer some questions, somebody senior signs to say it's all true, and an assessor marks them. It costs from £320 plus VAT for the smallest firms, and lasts a year. The questions are free to read, so you can see what you'd fail before you pay.[^2]
+You answer some questions, somebody senior signs to say it's all true, and an assessor marks them. It costs from £320 plus VAT for the smallest firms, and lasts a year. The questions are free to read, so you can see what you'd fail before you pay. Funding for smaller businesses comes and goes too, so check whether you qualify for a discount before you buy.[^2]
 
 With Cyber Essentials Plus, somebody from outside tests a sample of your computers to see whether your answers are true. Pay for it when a customer asks, or when being wrong would cost you more than the test.
 
@@ -116,7 +116,7 @@ Blue looked at Ellen. Ellen looked at the guard.
 "Don't look at me," said the guard. "I've given up lists."
 
 [^1]: Often ISO/IEC 27001, for deciding who owns each risk and why each control is there. The CIS Controls and CIS Benchmarks help with what to do first and how to set it up.
-[^2]: National Cyber Security Centre, [Cyber Essentials: Requirements for IT Infrastructure v3.3](https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf), April 2026. Prices and questions are from [IASME](https://iasme.co.uk/cyber-essentials/), which runs the scheme, as at December 2026. The 14 days apply to updates the supplier calls critical or high risk, that score 7 or more on the CVSS v3 severity scale, or that come with no details of how serious the problem is.
+[^2]: National Cyber Security Centre, [Cyber Essentials: Requirements for IT Infrastructure v3.3](https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf), April 2026. Prices and questions are from [IASME](https://iasme.co.uk/cyber-essentials/), which runs the scheme, as at December 2026. At that date, the government's [First Step Fund](https://www.gov.uk/government/publications/cyber-essentials-funding-package/cyber-essentials-funding-package) was taking 75% off for UK organisations with fewer than 250 staff that hadn't held a certificate in the last four years. That cut the smallest price to £80 plus VAT. It was due to end on 31 March 2027, or sooner if the money ran out. IASME has [the rules and the application](https://firststep.iasme.co.uk/). The 14 days apply to updates the supplier calls critical or high risk, that score 7 or more on the CVSS v3 severity scale, or that come with no details of how serious the problem is.
 [^3]: Usually. A fake page can ask for the code too. Passkeys and security keys (the guidance below calls them FIDO2) are much harder to trick, because they only work on the real site. See the National Cyber Security Centre's [Recommended types of MFA](https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/recommended-types-of-mfa). MFA (multi-factor authentication) is the trade's name for a second step.
 [^4]: PCI Security Standards Council, [FAQ 1319](https://www.pcisecuritystandards.org/faqs/1319/), on requirement 3.3.1.2 of PCI DSS, and [FAQ 1092](https://www.pcisecuritystandards.org/faqs/1092/), on businesses that hand all their card payments to somebody else.
 [^5]: UK GDPR, [Article 32](https://www.legislation.gov.uk/eur/2016/679/article/32) on security and [Article 33](https://www.legislation.gov.uk/eur/2016/679/article/33) on telling the regulator, which is the Information Commission (until 30 September 2026, the Information Commissioner's Office).

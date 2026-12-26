@@ -32,7 +32,7 @@ Next to it was that morning's report from the machine. "Who's J. Bond?"
 
 "Nobody," said Ellen. "We only worry when Bond's missing."
 
-The finance manager had been standing beside a framed certificate, waiting for it to be noticed. *Cyber Essentials Plus*, it said, and it covered the whole venue. They had failed at the first go, thanks to a tablet behind the bar that nobody had updated since it was unwrapped. The scanner company had a new certificate too, and this one covered the support desk.
+The finance manager had been standing beside a framed certificate, waiting for it to be noticed. *Cyber Essentials Plus. Whole organisation.* The venue had failed at the first go, thanks to a tablet behind the bar that nobody had updated since it was unwrapped. The scanner company had a new certificate too, and this one covered the support desk.
 
 The auditor read the small type on the venue's certificate. "This is from April. What about now?"
 
