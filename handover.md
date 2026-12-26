@@ -62,9 +62,9 @@ At nine on Tuesday morning, the venue announced the gig nobody was supposed to k
 
 Somewhere else, a machine read everything the venue had just published about itself: the press release, the staff page, the box office manager's proud little post. It took about forty seconds. Then it started writing.
 
-By Wednesday afternoon, Ellen in the box office had an email from the tour manager. Friendly, rushed, all the right in-jokes about the rider. Could Ellen check the revised guest list before tomorrow? Just sign in here.
+By Wednesday afternoon, Ellen in the box office had an email from the tour manager. Friendly, rushed, all the right in-jokes about the rider. Could she check the revised guest list before tomorrow? Just sign in here.
 
-Ellen signed in. Of course Ellen did. Everything that week was urgent, and this looked exactly like Wednesday.
+Ellen signed in. Of course she did. Everything that week was urgent, and this looked exactly like Wednesday.
 
 The attacker didn't touch a thing. Not yet.
 
@@ -74,7 +74,7 @@ Blue was halfway through a pizza with eleven things on fire, and very nearly app
 
 So Blue rang Ellen.
 
-Ellen was on the door. Ellen hadn't sent anything.
+She was on the door. She hadn't sent anything.
 
 By half past eight the account was locked and the takings were safe, and four thousand people had no idea. Then the lights went down, and the lead guitarist's famous green Fender Stratocaster crunched out a power chord that rattled the pint glasses in the back row.
 
@@ -82,7 +82,7 @@ Nobody cheered for the dual approval rule. Nobody ever does. That's rather the p
 
 ## Open items
 
-- Names for characters and the heavy rock band (Ellen is settled; Blue's name is provisional, but their pronouns are settled as they/them).
+- Names for characters and the heavy rock band (Ellen is settled, and is she/her; Blue's name is provisional, but their pronouns are settled as they/them).
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
 - Before publishing: recheck Cyber Essentials (v3.3, April 2026) and its prices, PCI DSS and the UK GDPR points in Chapter 6.
 - Kindle: pricing and format; open on GitHub from day one or later.

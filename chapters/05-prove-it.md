@@ -2,9 +2,9 @@
 
 On Thursday morning they tried to answer the guard's question. Ellen took a laptop to the café over the road, bought a flat white in the name of assurance, and signed in from somewhere the system had never seen. Blue sat at the duty desk and watched the phone.
 
-Nothing happened. Blue checked the volume. Ellen finished the coffee.
+Nothing happened. Blue checked the volume. Ellen finished her coffee.
 
-After twenty minutes, Ellen's own phone buzzed. It was the sound engineer who had left two years ago to work on a cruise ship.
+After twenty minutes, her own phone buzzed. It was the sound engineer who had left two years ago to work on a cruise ship.
 
 *Hi! Just had a security alert about you. Are you OK? Am off Madeira.*
 
