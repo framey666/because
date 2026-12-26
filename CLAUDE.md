@@ -49,7 +49,7 @@ Running idea: every Bond has an army of people behind the agent.
 
 ## Characters
 
-Ellen works in the box office. Blue, the duty manager, is a provisional name. Blue's pronouns are they/them.
+Ellen works in the box office. Her pronouns are she/her. Blue, the duty manager, is a provisional name. Blue's pronouns are they/them.
 
 ## Sources
 

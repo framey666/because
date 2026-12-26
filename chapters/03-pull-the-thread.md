@@ -64,7 +64,7 @@ The blanks are the useful part. An empty row is a control with no reason. Hello,
 
 Nobody knew. That was the long silence from the audit, back again. The cloud company guards its own building, but it doesn't know who works at the venue. Deciding who gets a login had always been the venue's job. It just hadn't been anybody's.
 
-Ellen went to look. It took ten minutes. One login belonged to a sound engineer who had left two years ago to work on a cruise ship.
+Ellen went to look. It took her ten minutes. One login belonged to a sound engineer who had left two years ago to work on a cruise ship.
 
 Then there was "Yes, once we know". On the night, locking the account worked, but only because Blue rang. That yes was leaning on a control that didn't exist, so Blue made a card for it: *Something rings us when a login behaves oddly.* There was nothing to put underneath it yet. Blue taped it up anyway, next to the ringed gap.
 
