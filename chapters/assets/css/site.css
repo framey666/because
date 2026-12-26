@@ -1,0 +1,808 @@
+/* Because I Said So: site styles.
+ *
+ * The same treatment as the DCC Field Guide, in this book's own colours:
+ * backstage plum for the header and links, one amber accent for the things
+ * you should notice. System fonts only: the site makes no outside calls.
+ * Every text colour is checked at 4.5:1 or better against the background it
+ * sits on, in light and dark mode.
+ */
+
+/* ------------------------------------------------------------------ */
+/* Tokens                                                              */
+/* ------------------------------------------------------------------ */
+
+:root {
+  /* Book type: a serif for headings, the system sans for reading. */
+  --book-serif: "Iowan Old Style", "Charter", "Bitstream Charter",
+    "Sitka Text", Cambria, Georgia, serif;
+  --md-text-font-family: system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --md-code-font-family: ui-monospace, "SF Mono", "Cascadia Mono", Menlo,
+    Consolas, "Liberation Mono", monospace;
+  --book-radius: 6px;
+  --book-measure: 42rem;
+}
+
+/* Light ("gig poster"): backstage plum leads, stage-light amber is the accent. */
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #4a1d3a;          /* header: plum */
+  --md-primary-fg-color--light: #63294e;
+  --md-primary-fg-color--dark: #351329;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #9c4f0c;           /* amber */
+  --md-accent-fg-color--transparent: #9c4f0c1a;
+
+  --md-default-bg-color: #fcf9f8;          /* paper with a hint of plum */
+  --md-default-fg-color: #25171f;
+  --md-default-fg-color--light: #55434d;
+  --md-default-fg-color--lighter: #6d5c65; /* small meta */
+  --md-default-fg-color--lightest: #25171f14;
+  --md-typeset-color: #25171f;
+  --md-typeset-a-color: #8b2a62;           /* plum links */
+  --md-code-bg-color: #f4ebef;
+  --md-code-fg-color: #35232d;
+  --md-footer-bg-color: #4a1d3a;
+  --md-footer-bg-color--dark: #351329;
+
+  --book-surface: #ffffff;
+  --book-tint: #f6edf1;
+  --book-rule: #e6d8df;
+  --book-edge: #8b2a62;
+  --book-amber-tint: #fdf3e4;
+  --book-amber-edge: #c8741a;
+  --book-card-line: #e3b9ad;               /* the ruled line on an index card */
+
+  /* Line drawings (assets/art/): ink, one amber accent, a plum wash. The
+     guitar is green because the story says so. */
+  --book-art-ink: #4a1d3a;
+  --book-art-accent: #c8741a;
+  --book-art-wash: #f3e3ea;
+  --book-art-paper: #fcf9f8;
+  --book-art-guitar: #3f9468;
+}
+
+/* Dark ("house lights down"): plum-black, not grey. */
+[data-md-color-scheme="slate"] {
+  --md-hue: 320;
+  --md-primary-fg-color: #35162a;
+  --md-primary-fg-color--light: #472039;
+  --md-primary-fg-color--dark: #240e1c;
+  --md-primary-bg-color: #f0e6eb;
+  --md-primary-bg-color--light: #f0e6ebb3;
+  --md-accent-fg-color: #f3b25f;
+  --md-accent-fg-color--transparent: #f3b25f1a;
+
+  --md-default-bg-color: #1a1117;
+  --md-default-fg-color: #ede3e8;
+  --md-default-fg-color--light: #cbb9c3;
+  --md-default-fg-color--lighter: #ab97a2;
+  --md-default-fg-color--lightest: #ede3e817;
+  --md-typeset-color: #ede3e8;
+  --md-typeset-a-color: #f0a3cb;           /* pink links */
+  --md-code-bg-color: #281a23;
+  --md-code-fg-color: #e8dbe2;
+  --md-footer-bg-color: #240e1c;
+  --md-footer-bg-color--dark: #190912;
+
+  --book-surface: #22161e;
+  --book-tint: #2a1b25;
+  --book-rule: #402b38;
+  --book-edge: #d6709f;
+  --book-amber-tint: #2d2118;
+  --book-amber-edge: #d98f3e;
+  --book-card-line: #6e4548;
+
+  --book-art-ink: #e3b3cc;
+  --book-art-accent: #efa04b;
+  --book-art-wash: #33202c;
+  --book-art-paper: #1a1117;
+  --book-art-guitar: #57b586;
+}
+
+/* ------------------------------------------------------------------ */
+/* Header                                                              */
+/* ------------------------------------------------------------------ */
+
+.md-header {
+  box-shadow: none;
+  border-bottom: 3px solid var(--book-amber-edge);
+}
+.md-header--shadow {
+  box-shadow: 0 1px 6px #0000001f;
+}
+.md-header__topic:first-child {
+  font-family: var(--book-serif);
+  font-weight: 700;
+  letter-spacing: 0.005em;
+}
+
+/* ------------------------------------------------------------------ */
+/* Reading column                                                      */
+/* ------------------------------------------------------------------ */
+
+.md-main {
+  background-color: var(--md-default-bg-color);
+}
+
+.md-typeset {
+  font-size: 0.86rem;            /* ~17px: comfortable for long reading */
+  line-height: 1.65;
+}
+
+/* Keep lines to a readable length on wide screens. */
+.md-content__inner {
+  max-width: var(--book-measure);
+}
+@media screen and (min-width: 76.25em) {
+  .md-content__inner {
+    margin-left: 1.6rem;
+  }
+}
+
+.md-typeset p,
+.md-typeset ul,
+.md-typeset ol {
+  hyphens: manual;
+}
+
+/* Headings: serif, ink, tight; a book rather than a dashboard. */
+.md-typeset h1,
+.md-typeset h2,
+.md-typeset h3,
+.md-typeset h4 {
+  font-family: var(--book-serif);
+  color: var(--md-default-fg-color);
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+.md-typeset h1 {
+  font-size: 1.85rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0.4em 0 0.9em;
+}
+@media screen and (max-width: 44.9375em) {
+  .md-typeset h1 {
+    font-size: 1.5rem;
+  }
+}
+.md-typeset h2 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 2.2em;
+  padding-top: 0.9em;
+  border-top: 1px solid var(--book-rule);
+}
+.md-typeset h3 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  margin-top: 1.8em;
+}
+.md-typeset h4 {
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.md-typeset strong {
+  font-weight: 650;
+}
+
+/* Links: underlined so they're findable without colour. */
+.md-typeset a {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  transition: color 150ms ease, text-decoration-color 150ms ease;
+}
+.md-typeset a:hover {
+  color: var(--md-accent-fg-color);
+  text-decoration-color: currentColor;
+}
+.md-typeset .headerlink {
+  text-decoration: none;
+}
+
+/* Visible keyboard focus everywhere. */
+:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.md-typeset hr {
+  border-bottom-color: var(--book-rule);
+}
+
+.md-typeset code {
+  font-size: 0.88em;
+  border-radius: 3px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Index cards and the pull quote                                      */
+/* ------------------------------------------------------------------ */
+
+/* Every quote box in the book is a card on the venue's wall, so it looks
+   like one: a ruled line across the top, and a pin. */
+[dir="ltr"] .md-typeset blockquote {
+  position: relative;
+  margin: 2em 0 1.8em;
+  padding: 1.9rem 1.2rem 0.9rem;
+  color: var(--md-default-fg-color);
+  background: linear-gradient(var(--book-card-line), var(--book-card-line))
+    0 1.25rem / 100% 1px no-repeat var(--book-surface);
+  border: 1px solid var(--book-rule);
+  border-radius: 3px;
+  box-shadow: 0 2px 8px #00000014;
+}
+.md-typeset blockquote::before {
+  content: "";
+  position: absolute;
+  top: -0.35rem;
+  left: calc(50% - 0.4rem);
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--book-amber-edge);
+  box-shadow: 0 2px 3px #00000033;
+}
+.md-typeset blockquote > :first-child {
+  margin-top: 0;
+}
+.md-typeset blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+/* The key message on the home page. */
+.md-typeset .book-line {
+  margin: 1.8em 0;
+  padding: 0.2rem 0 0.2rem 1.1rem;
+  border-left: 4px solid var(--md-accent-fg-color);
+}
+.md-typeset .book-line p {
+  margin: 0;
+  font-family: var(--book-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+/* ------------------------------------------------------------------ */
+/* Tables                                                              */
+/* ------------------------------------------------------------------ */
+
+.md-typeset table:not([class]) {
+  font-size: 0.74rem;            /* Material's default is smaller */
+  line-height: 1.5;
+  border: 1px solid var(--book-rule);
+  border-radius: var(--book-radius);
+  background: var(--book-surface);
+  box-shadow: none;
+}
+.md-typeset table:not([class]) th {
+  background: var(--book-tint);
+  color: var(--md-default-fg-color);
+  font-weight: 650;
+  font-size: 0.7rem;
+  letter-spacing: 0.01em;
+  border-bottom: 2px solid var(--book-rule);
+  vertical-align: bottom;
+}
+.md-typeset table:not([class]) th,
+.md-typeset table:not([class]) td {
+  padding: 0.6em 0.9em;
+}
+.md-typeset table:not([class]) td {
+  border-top: 1px solid var(--book-rule);
+  vertical-align: top;
+}
+.md-typeset table:not([class]) tbody tr:nth-child(even) td {
+  background: color-mix(in srgb, var(--book-tint) 55%, transparent);
+}
+.md-typeset table:not([class]) tbody tr:hover {
+  box-shadow: none;
+}
+.md-typeset table:not([class]) tbody tr:hover td {
+  background: var(--book-tint);
+}
+/* First column usually names the thing; give it a little weight. */
+.md-typeset table:not([class]) td:first-child {
+  color: var(--md-default-fg-color);
+}
+
+/* Tables fill the column; wide ones still scroll inside their box on
+   small screens (Material's wrapper does the scrolling). */
+.md-typeset__table {
+  width: 100%;
+}
+.md-typeset__table table:not([class]) {
+  display: table;
+  width: 100%;
+}
+
+/* ------------------------------------------------------------------ */
+/* "What this means for you" (wrapped by hooks/book_pages.py)          */
+/* ------------------------------------------------------------------ */
+
+.md-typeset .book-roles table:not([class]) td:first-child {
+  width: 9.5rem;
+  font-family: var(--book-serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+/* The small business owner comes first, and it shows. */
+.md-typeset .book-roles table:not([class]) tbody tr:first-child td {
+  background: var(--book-amber-tint);
+}
+.md-typeset .book-roles table:not([class]) tbody tr:first-child td:first-child {
+  box-shadow: inset 4px 0 0 var(--book-amber-edge);
+}
+/* On phones each role sits above its advice, so nothing is squeezed. */
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .book-roles thead {
+    position: absolute;
+    clip: rect(0 0 0 0);
+  }
+  .md-typeset .book-roles table:not([class]),
+  .md-typeset .book-roles tbody,
+  .md-typeset .book-roles tr,
+  .md-typeset .book-roles td {
+    display: block;
+  }
+  .md-typeset .book-roles table:not([class]) td:first-child {
+    width: auto;
+    padding-bottom: 0;
+  }
+  .md-typeset .book-roles table:not([class]) td + td {
+    padding-top: 0.25rem;
+    border-top: 0;
+  }
+  .md-typeset .book-roles table:not([class]) tbody tr:first-child td + td {
+    box-shadow: inset 4px 0 0 var(--book-amber-edge);
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Navigation                                                          */
+/* ------------------------------------------------------------------ */
+
+.md-nav {
+  font-size: 0.7rem;
+}
+.md-nav__item--section > .md-nav__link {
+  font-family: var(--book-serif);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--book-edge);
+}
+.md-nav__link--active,
+.md-nav__item .md-nav__link--active {
+  color: var(--md-typeset-a-color);
+  font-weight: 650;
+}
+.md-nav__link:hover,
+.md-nav__link:focus {
+  color: var(--md-accent-fg-color);
+}
+.md-nav--secondary .md-nav__title {
+  font-family: var(--book-serif);
+}
+
+/* Footer previous/next */
+.md-footer__title {
+  font-family: var(--book-serif);
+}
+
+/* ------------------------------------------------------------------ */
+/* Opening paragraph                                                   */
+/* ------------------------------------------------------------------ */
+
+/* The paragraph straight after a page title (the opening scene in a
+   chapter, the pitch on the home page) is set a touch larger. */
+.md-typeset h1 + p {
+  font-size: 1.04em;
+  line-height: 1.6;
+  color: var(--md-default-fg-color);
+}
+
+/* ------------------------------------------------------------------ */
+/* Chapter titles (spans added by hooks/book_pages.py)             */
+/* ------------------------------------------------------------------ */
+
+/* Hidden from sight, still read aloud and copied. */
+.book-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.md-typeset h1 {
+  margin-bottom: 1.1em;
+}
+.md-typeset .book-title-label {
+  display: block;
+  margin-bottom: 0.55rem;
+  font-family: var(--md-text-font-family);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+.md-typeset .book-title-main {
+  display: block;
+}
+/* Short rule under the title block, like a chapter opener. */
+.md-typeset h1::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 1.1rem;
+  background: var(--md-accent-fg-color);
+  border-radius: 2px;
+}
+
+/* ------------------------------------------------------------------ */
+/* Home page (chapters/index.md)                                       */
+/* ------------------------------------------------------------------ */
+
+.md-typeset h1#because-i-said-so {
+  font-size: 2.4rem;
+  letter-spacing: -0.005em;
+  margin-bottom: 0.6em;
+}
+/* The subtitle comes from mkdocs.yml. */
+.md-typeset .book-subtitle {
+  font-family: var(--book-serif);
+  font-size: 1.15rem;
+  line-height: 1.4;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset h1#because-i-said-so::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 1rem;
+  background: var(--md-accent-fg-color);
+  border-radius: 2px;
+}
+
+/* "Start here": one card per reader situation. */
+.md-typeset .book-routes > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+  gap: 0.8rem;
+  margin: 1.2em 0 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .book-routes > ul > li {
+  margin: 0;
+  padding: 0.85rem 1rem 0.9rem;
+  background: var(--book-surface);
+  border: 1px solid var(--book-rule);
+  border-top: 3px solid var(--book-edge);
+  border-radius: var(--book-radius);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.md-typeset .book-routes > ul > li:hover,
+.md-typeset .book-routes > ul > li:focus-within {
+  border-color: var(--book-edge);
+  box-shadow: 0 2px 10px #0000000f;
+}
+.md-typeset .book-routes > ul > li > * {
+  margin: 0;
+}
+.md-typeset .book-routes > ul > li > p:first-child {
+  margin-bottom: 0.35rem;
+  font-family: var(--book-serif);
+  font-size: 0.92rem;
+  line-height: 1.35;
+}
+.md-typeset .book-routes > ul > li > p:first-child strong {
+  font-weight: 700;
+}
+
+/* "The parts": big serif numerals down the margin. */
+.md-typeset .book-parts > ol {
+  counter-reset: book-part;
+  list-style: none;
+  margin: 1em 0 0;
+  padding: 0;
+}
+.md-typeset .book-parts > ol > li {
+  counter-increment: book-part;
+  position: relative;
+  margin: 0;
+  padding: 0.85rem 0 0.85rem 3.2rem;
+  border-top: 1px solid var(--book-rule);
+}
+.md-typeset .book-parts > ol > li:last-child {
+  border-bottom: 1px solid var(--book-rule);
+}
+.md-typeset .book-parts > ol > li::before {
+  content: counter(book-part);
+  position: absolute;
+  left: 0.2rem;
+  top: 0.55rem;
+  font-family: var(--book-serif);
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--md-accent-fg-color);
+}
+.md-typeset .book-parts > ol > li strong a {
+  font-family: var(--book-serif);
+  font-size: 1.05em;
+}
+
+/* ------------------------------------------------------------------ */
+/* Line drawings                                                       */
+/* ------------------------------------------------------------------ */
+
+/* hooks/artwork.py inlines each drawing, so it picks up the colours above. */
+.md-typeset .book-art {
+  display: block;
+}
+.md-typeset .book-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The cover, above the home page title. */
+.md-typeset .book-hero {
+  margin: 0.4rem 0 1.2rem;
+}
+
+/* Part opener: the Part's drawing and name, above its first chapter. */
+.md-typeset .book-part-opener {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.4rem 0 1.6rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--book-rule);
+}
+.md-typeset .book-part-opener .book-art {
+  flex: 0 0 8.5rem;
+}
+.md-typeset .book-part-name {
+  margin: 0;
+  font-family: var(--book-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--md-default-fg-color);
+}
+.md-typeset .book-part-number {
+  display: block;
+  margin-bottom: 0.2rem;
+  font-family: var(--md-text-font-family);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--md-accent-fg-color);
+}
+@media screen and (max-width: 30em) {
+  .md-typeset .book-part-opener .book-art {
+    flex-basis: 6rem;
+  }
+  .md-typeset .book-part-name {
+    font-size: 1.1rem;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Small things                                                        */
+/* ------------------------------------------------------------------ */
+
+::selection {
+  background: color-mix(in srgb, var(--md-accent-fg-color) 28%, transparent);
+}
+
+/* Bold-led numbered steps ("1. **Do the thing.** Then...") get a little air. */
+.md-typeset ol > li + li,
+.md-typeset ul > li + li {
+  margin-top: 0.35em;
+}
+
+/* Previous / next at the foot of each page. */
+.md-footer__inner {
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+.md-footer__link:hover .md-footer__title,
+.md-footer__link:focus .md-footer__title {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.md-footer-meta {
+  font-size: 0.66rem;
+}
+.md-footer-meta .md-copyright {
+  color: var(--md-primary-bg-color);
+}
+
+/* ------------------------------------------------------------------ */
+/* Motion and print                                                    */
+/* ------------------------------------------------------------------ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Print: for anyone who prints a chapter or saves it as PDF. Black text
+   on white whatever the screen mode, no site furniture, link addresses
+   written out, and tables and cards kept whole where they fit.
+   The title and page numbers go in the page footer. */
+@page {
+  size: A4;
+  margin: 16mm 15mm 18mm;
+  @bottom-left {
+    content: "Because I Said So";
+    font: 8pt system-ui, sans-serif;
+    color: #555;
+  }
+  @bottom-right {
+    content: counter(page);
+    font: 8pt system-ui, sans-serif;
+    color: #555;
+  }
+}
+
+@media print {
+  /* Light colours, even if the reader was in dark mode. */
+  :root,
+  [data-md-color-scheme] {
+    color-scheme: light;
+  }
+  [data-md-color-scheme] {
+    --md-default-bg-color: #ffffff;
+    --md-default-fg-color: #000000;
+    --md-default-fg-color--light: #333333;
+    --md-default-fg-color--lighter: #555555;
+    --md-default-fg-color--lightest: #00000014;
+    --md-typeset-color: #000000;
+    --md-typeset-a-color: #000000;
+    --md-accent-fg-color: #8a4510;
+    --book-card-line: #999999;
+    --book-art-guitar: #3f9468;
+    --md-code-bg-color: #f3f3f0;
+    --md-code-fg-color: #000000;
+    --book-surface: #ffffff;
+    --book-tint: #ffffff;
+    --book-rule: #999999;
+    --book-tint: #ffffff;
+    --book-edge: #4a1d3a;
+    --book-amber-tint: #ffffff;
+    --book-amber-edge: #8a4510;
+    --book-art-ink: #4a1d3a;
+    --book-art-accent: #c8741a;
+    --book-art-wash: #f3e3ea;
+    --book-art-paper: #ffffff;
+  }
+  html,
+  body,
+  .md-container,
+  .md-main,
+  .md-content {
+    background: #ffffff !important;
+    color: #000000;
+  }
+  html {
+    font-size: 125%;   /* body text prints at about 10.5pt */
+  }
+
+  /* No site furniture: menus, header, search, footer, buttons. */
+  .md-header,
+  .md-tabs,
+  .md-sidebar,
+  .md-search,
+  .md-footer,
+  .md-top,
+  .md-dialog,
+  .md-source,
+  .md-content__button,
+  .md-typeset .headerlink {
+    display: none !important;
+  }
+  .md-main__inner,
+  .md-content,
+  .md-content__inner {
+    margin: 0 !important;
+    padding: 0 !important;
+    max-width: none;
+  }
+  .md-grid {
+    max-width: none;
+  }
+  .md-typeset {
+    font-size: 0.7rem;
+    line-height: 1.5;
+  }
+
+  /* Write out where outside links go; internal links stay as text. */
+  .md-typeset a {
+    text-decoration: none;
+  }
+  .md-typeset a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    color: #444444;
+    word-break: break-all;
+  }
+
+  /* Keep things whole where they fit on a page. */
+  .md-typeset h1,
+  .md-typeset h2,
+  .md-typeset h3,
+  .md-typeset h4 {
+    break-after: avoid;
+  }
+  .md-typeset p,
+  .md-typeset li {
+    orphans: 3;
+    widows: 3;
+  }
+  .md-typeset table,
+  .md-typeset blockquote,
+  .md-typeset pre,
+  .md-typeset .book-art,
+  .md-typeset .book-part-opener,
+  .md-typeset .book-routes > ul > li {
+    break-inside: avoid;
+  }
+  .md-typeset tr {
+    break-inside: avoid;
+  }
+  .md-typeset thead {
+    display: table-header-group;   /* repeat headers if a long table splits */
+  }
+  .md-typeset__scrollwrap,
+  .md-typeset__table {
+    overflow: visible !important;
+    margin: 0 !important;
+  }
+  .md-typeset table:not([class]) {
+    font-size: 0.85em;
+    box-shadow: none;
+    border: 1px solid #999999;
+  }
+
+  /* Boxes: a rule and plain text, no fills. */
+  .md-typeset blockquote {
+    background: none !important;
+    box-shadow: none !important;
+  }
+  .md-typeset .book-hero {
+    max-width: 80%;
+  }
+}
+
+/* The title's own permalink adds an empty line underneath; a page is
+   linked by its address anyway. */
+.md-typeset h1 .headerlink {
+  display: none;
+}

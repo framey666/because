@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="book-art-svg">
+  <!-- Because I Said So: the opening. A slice of pizza and two tickets. Hand-drawn line art.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--book-art-accent,#c8741a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--book-art-wash,#f3e3ea)}
+    .art-pf{fill:var(--book-art-paper,#fcf9f8)}
+    .art-af{fill:var(--book-art-accent,#c8741a)}
+    .art-if{fill:var(--book-art-ink,#4a1d3a)}
+    .art-gf{fill:var(--book-art-guitar,#3f9468)}
+  </style>
+  <circle class="art-wf" cx="120" cy="82" r="70"/>
+  <g transform="translate(158 66) rotate(14)">
+  <path class="art-pf" d="M-52 -24 H52 V-8 a8 8 0 0 0 0 16 V24 H-52 V8 a8 8 0 0 0 0 -16 Z"/><path class="art-ln" d="M-52 -24 H52 V-8 a8 8 0 0 0 0 16 V24 H-52 V8 a8 8 0 0 0 0 -16 Z"/>
+  <path class="art-fn" stroke-dasharray="4 5" d="M26 -24 V24"/>
+  <path class="art-ln" d="M-34 -8 H12 M-34 6 H-4"/>
+  </g>
+  <g transform="translate(164 100) rotate(-7)">
+  <path class="art-pf" d="M-52 -24 H52 V-8 a8 8 0 0 0 0 16 V24 H-52 V8 a8 8 0 0 0 0 -16 Z"/><path class="art-ln" d="M-52 -24 H52 V-8 a8 8 0 0 0 0 16 V24 H-52 V8 a8 8 0 0 0 0 -16 Z"/>
+  <path class="art-fn" stroke-dasharray="4 5" d="M26 -24 V24"/>
+  <path class="art-ln" d="M-34 -8 H12"/>
+  <path class="art-ac" d="M-34 6 H-4"/>
+  </g>
+  <path class="art-pf" d="M30 40 Q72 14 114 40 L80 122 q-5 -8 -10 -3 q-6 5 -9 -6 Z"/><path class="art-ln" d="M30 40 Q72 14 114 40 L80 122 q-5 -8 -10 -3 q-6 5 -9 -6 Z"/>
+  <path class="art-wf" d="M26 44 Q22 32 32 30 Q72 6 112 30 Q122 34 118 44 Q108 50 104 42 Q72 24 40 42 Q34 50 26 44 Z"/><path class="art-ln" d="M26 44 Q22 32 32 30 Q72 6 112 30 Q122 34 118 44 Q108 50 104 42 Q72 24 40 42 Q34 50 26 44 Z"/>
+  <circle class="art-af" cx="58" cy="58" r="8"/>
+  <circle class="art-af" cx="88" cy="60" r="8"/>
+  <circle class="art-af" cx="72" cy="86" r="7"/>
+  <path class="art-fn" d="M72 52 l5 5 M60 78 l-3 5 M86 78 l3 -4"/>
+</svg>

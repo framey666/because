@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Because I Said So, favicon: a plectrum that asks why. -->
+  <rect width="64" height="64" rx="14" fill="#4a1d3a"/>
+  <g transform="translate(3.200 3.200) scale(.9)">
+    <path d="M32 7 C46 7 57 12 57 22 C57 36 43 54 32 58 C21 54 7 36 7 22 C7 12 18 7 32 7 Z" fill="#f3b25f"/>
+    <path d="M24 24 a8.500 8 0 1 1 12 7 q-4 2 -4 7" fill="none" stroke="#4a1d3a" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="32" cy="46.500" r="3.600" fill="#4a1d3a"/>
+  </g>
+</svg>

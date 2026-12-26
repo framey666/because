@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="book-art-svg">
+  <!-- Because I Said So: the close. An amplifier, loud enough to rattle a pint glass. Hand-drawn line art.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--book-art-accent,#c8741a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--book-art-wash,#f3e3ea)}
+    .art-pf{fill:var(--book-art-paper,#fcf9f8)}
+    .art-af{fill:var(--book-art-accent,#c8741a)}
+    .art-if{fill:var(--book-art-ink,#4a1d3a)}
+    .art-gf{fill:var(--book-art-guitar,#3f9468)}
+  </style>
+  <circle class="art-wf" cx="120" cy="82" r="70"/>
+  <path class="art-pf" d="M67 62 H173 A5 5 0 0 1 178 67 V141 A5 5 0 0 1 173 146 H67 A5 5 0 0 1 62 141 V67 A5 5 0 0 1 67 62 Z"/><path class="art-ln" d="M67 62 H173 A5 5 0 0 1 178 67 V141 A5 5 0 0 1 173 146 H67 A5 5 0 0 1 62 141 V67 A5 5 0 0 1 67 62 Z"/>
+  <path class="art-ln" d="M62 80 H178"/>
+  <circle class="art-if" cx="74" cy="71" r="2.6"/>
+  <circle class="art-if" cx="85" cy="71" r="2.6"/>
+  <circle class="art-if" cx="96" cy="71" r="2.6"/>
+  <circle class="art-af" cx="166" cy="71" r="3.2"/>
+  <path class="art-wf" d="M72 87 H168 A3 3 0 0 1 171 90 V136 A3 3 0 0 1 168 139 H72 A3 3 0 0 1 69 136 V90 A3 3 0 0 1 72 87 Z"/>
+  <path class="art-fn" d="M77 87 V139 M85 87 V139 M93 87 V139 M101 87 V139 M109 87 V139 M117 87 V139 M125 87 V139 M133 87 V139 M141 87 V139 M149 87 V139 M157 87 V139 M165 87 V139"/>
+  <path class="art-ln" style="stroke-width:1.8" d="M72 87 H168 A3 3 0 0 1 171 90 V136 A3 3 0 0 1 168 139 H72 A3 3 0 0 1 69 136 V90 A3 3 0 0 1 72 87 Z"/>
+  <path class="art-pf" d="M104 62 L99 20 H137 L132 62 Z"/><path class="art-ln" d="M104 62 L99 20 H137 L132 62 Z"/>
+  <path class="art-af" d="M103.300 46 L101.500 31 Q110 27 118 31 T134.500 31 L132.700 46 L131 60.500 H105 Z" opacity=".55"/>
+  <path class="art-ln" d="M104 62 L99 20 H137 L132 62 Z"/>
+  <path class="art-fn" style="opacity:.8" d="M88 28 q-6 8 0 16 M80 22 q-11 14 0 28 M148 28 q6 8 0 16 M156 22 q11 14 0 28"/>
+  <path class="art-ac" d="M46 84 q-12 20 0 40 M32 76 q-18 28 0 56 M194 84 q12 20 0 40 M208 76 q18 28 0 56"/>
+</svg>

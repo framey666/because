@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" class="book-art-svg">
+  <!-- Because I Said So: Part 2 (How). Cards on the wall, joined by string. Hand-drawn line art.
+       Colours come from the site's CSS (the hex values are fallbacks). -->
+  <style>
+    .art-ln{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-fn{fill:none;stroke:var(--book-art-ink,#4a1d3a);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.55}
+    .art-ac{fill:none;stroke:var(--book-art-accent,#c8741a);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .art-wf{fill:var(--book-art-wash,#f3e3ea)}
+    .art-pf{fill:var(--book-art-paper,#fcf9f8)}
+    .art-af{fill:var(--book-art-accent,#c8741a)}
+    .art-if{fill:var(--book-art-ink,#4a1d3a)}
+    .art-gf{fill:var(--book-art-guitar,#3f9468)}
+  </style>
+  <circle class="art-wf" cx="120" cy="82" r="70"/>
+  <g transform="translate(58 58) rotate(-5) scale(.72)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-30 -8 H14 V24 H-30 Z"/><path class="art-ln" d="M-30 -8 H14 V24 H-30 Z"/>
+  <path class="art-ln" d="M-30 -8 L-8 10 L14 -8"/>
+  <path class="art-ac" d="M32 -14 V14 a9 9 0 0 1 -18 0 l0 -3 l6 6"/>
+  </g>
+  <g transform="translate(134 80) rotate(4) scale(.72)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-29 30 v-4 a13 13 0 0 1 26 0 v4 Z"/><path class="art-ln" d="M-29 30 v-4 a13 13 0 0 1 26 0 v4 Z"/>
+  <circle class="art-pf" cx="-16" cy="2" r="7.5"/>
+  <circle class="art-ln" cx="-16" cy="2" r="7.5"/>
+  <path class="art-pf" d="M3 30 v-4 a13 13 0 0 1 26 0 v4 Z"/><path class="art-ln" d="M3 30 v-4 a13 13 0 0 1 26 0 v4 Z"/>
+  <circle class="art-pf" cx="16" cy="2" r="7.5"/>
+  <circle class="art-ln" cx="16" cy="2" r="7.5"/>
+  </g>
+  <g transform="translate(198 46) rotate(-4) scale(.72)">
+  <path class="art-pf" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/><path class="art-ln" d="M-47 -34 H47 A3 3 0 0 1 50 -31 V35 A3 3 0 0 1 47 38 H-47 A3 3 0 0 1 -50 35 V-31 A3 3 0 0 1 -47 -34 Z"/>
+  <path class="art-fn" d="M-50 -18 H50"/>
+  <path class="art-pf" d="M-29 -10 H29 A3 3 0 0 1 32 -7 V21 A3 3 0 0 1 29 24 H-29 A3 3 0 0 1 -32 21 V-7 A3 3 0 0 1 -29 -10 Z"/><path class="art-ln" d="M-29 -10 H29 A3 3 0 0 1 32 -7 V21 A3 3 0 0 1 29 24 H-29 A3 3 0 0 1 -32 21 V-7 A3 3 0 0 1 -29 -10 Z"/>
+  <path class="art-ln" d="M-10 32 H10 M0 24 V32"/>
+  <path class="art-ac" d="M-10 7 l7 7 l14 -14"/>
+  </g>
+  <path class="art-ac" d="M58 124 C20 110 14 60 56 36"/>
+  <path class="art-ac" d="M56 36 Q96 59 136 58"/>
+  <path class="art-ac" d="M136 58 Q166 55 196 24"/>
+  <circle class="art-af" cx="56" cy="36" r="4.5"/>
+  <circle class="art-af" cx="136" cy="58" r="4.5"/>
+  <circle class="art-af" cx="196" cy="24" r="4.5"/>
+  <circle class="art-wf" cx="72" cy="130" r="20"/>
+  <circle class="art-ln" cx="72" cy="130" r="20"/>
+  <path class="art-ac" style="stroke-width:1.8" d="M54 124 Q72 108 88 140 M52 133 Q70 118 82 147 M56 142 Q72 128 74 150 M70 110 Q86 120 92 132"/>
+</svg>

@@ -1,0 +1,4 @@
+# Website build output (mkdocs build)
+site/
+
+__pycache__/

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+
+{#- Link previews (LinkedIn, Teams, Slack and the rest): one card for the
+    whole site, drawn for it in assets/art/. No tracking, no outside calls.
+    The picture needs a full web address, so it waits until site_url is set. -#}
+{% block extrahead %}
+  {%- set card_title = config.site_name if page.is_homepage else (page.title | striptags) ~ " | " ~ config.site_name %}
+  <meta property="og:type" content="{{ 'website' if page.is_homepage else 'article' }}">
+  <meta property="og:site_name" content="{{ config.site_name }}">
+  <meta property="og:title" content="{{ card_title }}">
+  <meta property="og:description" content="{{ config.site_description }}">
+  {%- if config.site_url %}
+  <meta property="og:url" content="{{ page.canonical_url }}">
+  <meta property="og:image" content="{{ config.site_url }}assets/art/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Because I Said So. A line drawing of index cards on a wall, joined by a string that runs to a green electric guitar.">
+  <meta name="twitter:card" content="summary_large_image">
+  {%- endif %}
+  <link rel="apple-touch-icon" href="{{ 'assets/art/apple-touch-icon.png' | url }}">
+{% endblock %}
