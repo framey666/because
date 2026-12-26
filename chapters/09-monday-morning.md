@@ -29,7 +29,7 @@ Then ask four questions.
 
 "Locked every night," said the guard, who had heard that sort of thing before. "Where's the key?"
 
-There was a pause.
+The T-shirt maker studied the ceiling.
 
 "On a hook," said the T-shirt maker. "Above the drawer."
 

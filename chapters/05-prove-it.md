@@ -4,7 +4,7 @@ On Thursday morning they tried to answer the guard's question. Ellen took a lapt
 
 Nothing happened. Blue checked the volume. Ellen finished her coffee.
 
-After twenty minutes, her own phone buzzed. It was the sound engineer who had left two years ago to work on a cruise ship.
+After twenty minutes, her own phone buzzed. It was the sound engineer from the cruise ship.
 
 *Hi! Just had a security alert about you. Are you OK? Am off Madeira.*
 

@@ -24,7 +24,7 @@ With the second person, they guessed nine in ten would be caught. Blue thought o
 
 "Keep that one," said the finance manager.
 
-Then they tried the £48,000. It would help with whatever was left of the payout risk, so that's £3,000. A stranger with a staff login could also get at customers' details or wreck ticket sales. They guessed £80,000, once in five years, which is £16,000 a year. So the whole risk came to £19,000.
+Then they tried the company at £48,000. It would help with two things. The first was the £3,000 a year still left from the fake payout request. The second was a stranger using a staff login to get at customers' details or wreck ticket sales. They guessed that would cost £80,000, once in five years, which is £16,000 a year. Together, that's £19,000 a year.
 
 Blue crossed something out.
 
