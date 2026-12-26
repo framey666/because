@@ -119,5 +119,5 @@ The T-shirt maker was looking at the wall, all the string and cards of it, with 
 
 "Nobody can," said Blue. "Pick one."
 
-[^1]: National Cyber Security Centre, [Cyber Essentials: Requirements for IT Infrastructure v3.3](https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf), April 2026. The price is for up to nine people, as of December 2026.
+[^1]: National Cyber Security Centre, [Cyber Essentials: Requirements for IT Infrastructure v3.3](https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf), April 2026. The price is for up to nine people, as of December 2026, before any discount (see Chapter 6).
 [^2]: UK GDPR, [Article 33](https://www.legislation.gov.uk/eur/2016/679/article/33) on telling the regulator, and [Article 34](https://www.legislation.gov.uk/eur/2016/679/article/34) on telling the people affected, which you must do when the risk to them is high. The first two jobs on Ellen's list follow the National Cyber Security Centre's advice on [recovering a hacked account](https://www.ncsc.gov.uk/guidance/recovering-a-hacked-account).
