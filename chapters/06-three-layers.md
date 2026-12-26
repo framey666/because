@@ -4,7 +4,7 @@ Ellen had asked the scanner company one question: if somebody stole one of your 
 
 The reply was a certificate. It said *Cyber Essentials*, and it had a tick on it.
 
-She read it properly. Under the company's name, in small type, it said *Partial organisation*. The certificate covered head office. The support desk, which held the three logins, wasn't in it.
+She read it properly. Under the company's name, in small type, it said what the certificate covered: head office. The support desk, which held the three logins, wasn't in it.
 
 "Are they lying?" asked Blue.
 
