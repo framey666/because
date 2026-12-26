@@ -57,7 +57,7 @@ So they asked two questions about each thing the machine might do. What does it 
 | Change where the money goes | Two people | You may never see it again |
 | Live with a risk | The person who owns it | A machine can't be sorry |
 
-Then Ellen thought about ten to seven on a show night, with four thousand people outside and the box office locked out of its own system. So they added an exception. From doors until the last song, the machine rings Blue but doesn't lock.
+Then Ellen thought about ten to seven on a show night, with four thousand people outside and the box office locked out of its own system. So they added an exception. From an hour before doors until the last song, the machine rings Blue but doesn't lock.
 
 "That's exactly when they came last time," said the guard.
 
@@ -101,7 +101,7 @@ AI is good at reading a long report, suggesting a rule or pointing at something 
 | Support team | Know how to undo whatever the machine does, and who can say so at four in the morning. |
 | Architect | Give every automatic decision a reason people can see and a way to challenge it. |
 
-The following Tuesday, Blue woke at seven to a missed call from the duty phone.
+The following Tuesday, Blue woke at seven to a missed call on the duty phone.
 
 *04:12. Finance manager signed in from somewhere new. Account locked.*
 
