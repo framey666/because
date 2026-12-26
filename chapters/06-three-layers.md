@@ -60,7 +60,7 @@ That left the scanners, which had their own way in. It never asked for a second 
 
 "So if we pass," said the finance manager, "we're safe?"
 
-"From the common tricks," said Ellen.
+"From most of the common tricks," said Ellen.
 
 Nothing in the questions asked whether a second person approves a new payout account, or whether anything rings when a login behaves oddly. Backups were recommended, but you could pass without one.
 
