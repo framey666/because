@@ -48,7 +48,17 @@ Ellen started that afternoon. One question asked whether every account was still
 
 Ellen's name went on the card.
 
-Another question asked how people signed in. When the scanners went in, somebody had opened a second way in, just for them, to get the job finished. It wanted a password and nothing else, and the venue's alert only watched the front door.
+Another question asked whether signing in took a second step. The venue's system offered one. It was on the same settings page as the alert Ellen had found switched off, and it was switched off too.
+
+Ellen read that twice. The fake page in the week of the gig had stolen one password, and one password was all the thief needed. With the second step on, it wouldn't have been enough.[^3]
+
+"So it wasn't just me," said Ellen.
+
+"It was never just you," said Blue.
+
+Ellen switched it on, and gave everybody until the end of the month to set it up. Most did it that day. The finance manager said they'd get round to it.
+
+Then there were the scanners. When they went in, somebody had opened a second way in, just for them, to get the job finished. It would never have asked for a second step, and the venue's alert only watched the front door.
 
 Ellen moved both logins to the front door and shut the other one. It took four clicks and one very nervous phone call.
 
@@ -64,7 +74,9 @@ Both are a photograph of one day, so ask two things of any certificate, includin
 
 "So if we pass," said the finance manager, "last month couldn't happen again?"
 
-Ellen went back through the questions. They didn't ask whether a second person approves a new payout account. They didn't ask whether anything rings when a login behaves oddly. Backups were recommended, but you could pass without one.
+"The stolen password wouldn't have been enough," said Ellen. "But they'd have tried something else."
+
+Ellen went back through the questions. Nothing asked whether a second person approves a new payout account. Nothing asked whether anything rings when a login behaves oddly. Backups were recommended, but you could pass without one.
 
 That isn't a fault. The scheme is meant to stop common attacks, and it was written by people who have never met you. Your own worst risk may need something that isn't on the list, which is why you still need the wall.
 
@@ -76,7 +88,7 @@ It had been started by someone long gone, for bookings taken over the phone. It 
 
 "That's not a computer," said Blue, hopefully.
 
-It didn't matter. The card rules cover card details wherever you put them, and those three digits must never be kept once the payment has gone through.[^3] The guard, who had some experience of ending books, took it to the shredder.
+It didn't matter. The card rules cover card details wherever you put them, and those three digits must never be kept once the payment has gone through.[^4] The guard, who had some experience of ending books, took it to the shredder.
 
 The best way to protect card details is not to have any. Let a payment company take the card on its own machine or its own web page, so that the number never touches yours. That makes your job much smaller, but it doesn't make it disappear. You still have to choose a company that follows the rules, check once a year that it still does, and make sure nobody has tampered with the card readers. There's a form to fill in as well. Your payment company will tell you which one, and may already have done, in an email you ignored.
 
@@ -84,7 +96,7 @@ The best way to protect card details is not to have any. Let a payment company t
 
 You can hand over the cards. You can't hand over the customers. Names, addresses and what somebody came to see are yours to look after, even when they sit on another company's computers.
 
-The law doesn't give you a list. It asks for security that suits the risk, which should sound familiar, and expects you to test that it works.[^4]
+The law doesn't give you a list. It asks for security that suits the risk, which should sound familiar, and expects you to test that it works.[^5]
 
 And there's a clock. If personal details are lost, stolen or seen by the wrong person, you have 72 hours from finding out to tell the regulator, unless it's unlikely to put anyone at risk.
 
@@ -121,5 +133,6 @@ Blue looked at Ellen. Ellen looked at the guard.
 
 [^1]: Often ISO/IEC 27001, a standard for deciding who owns each risk and why each control is there. The CIS Controls and CIS Benchmarks then help with what to do first and exactly how to set it up.
 [^2]: National Cyber Security Centre, [Cyber Essentials: Requirements for IT Infrastructure v3.3](https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf), April 2026. Prices and the questions come from [IASME](https://iasme.co.uk/cyber-essentials/), which runs the scheme, as at December 2026. The 14 days apply to updates the supplier calls critical or high risk, or that score 7 or more out of 10 on the usual severity scale (CVSS v3).
-[^3]: PCI Security Standards Council, [FAQ 1319](https://www.pcisecuritystandards.org/faqs/1319/), on requirement 3.3.1.2 of PCI DSS, and [FAQ 1092](https://www.pcisecuritystandards.org/faqs/1092/), on businesses that hand all their card payments to somebody else.
-[^4]: UK GDPR, [Article 32](https://www.legislation.gov.uk/eur/2016/679/article/32) on security and [Article 33](https://www.legislation.gov.uk/eur/2016/679/article/33) on telling the regulator. The regulator is the Information Commission, which took over from the Information Commissioner's Office in 2026.
+[^3]: Usually. A fake page can ask for the code as well, and a quick thief can use it before it expires. Passkeys and security keys are much harder to trick, because they only work on the real site. The National Cyber Security Centre compares the options in [Recommended types of MFA](https://www.ncsc.gov.uk/collection/mfa-for-your-corporate-online-services/recommended-types-of-mfa). MFA, or multi-factor authentication, is the trade's name for a second step.
+[^4]: PCI Security Standards Council, [FAQ 1319](https://www.pcisecuritystandards.org/faqs/1319/), on requirement 3.3.1.2 of PCI DSS, and [FAQ 1092](https://www.pcisecuritystandards.org/faqs/1092/), on businesses that hand all their card payments to somebody else.
+[^5]: UK GDPR, [Article 32](https://www.legislation.gov.uk/eur/2016/679/article/32) on security and [Article 33](https://www.legislation.gov.uk/eur/2016/679/article/33) on telling the regulator. The regulator is the Information Commission, which took over from the Information Commissioner's Office in 2026.
