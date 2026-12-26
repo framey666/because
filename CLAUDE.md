@@ -18,7 +18,7 @@ Act as co-author and critical editor. Put flaws first: say what is wrong with a 
 ## Voice
 
 - UK English, plain and punchy, with humour.
-- Write for bid managers, risk owners, engineers, support teams and architects.
+- Write for small business owners, security professionals, risk owners, engineers, support teams and architects.
 - Keep it short. The whole book should be readable in a couple of sittings.
 
 ## The argument
