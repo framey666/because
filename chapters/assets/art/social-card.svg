@@ -14,6 +14,7 @@
   <rect width="1200" height="630" style="fill:#fcf9f8"/>
   <rect width="1200" height="16" style="fill:#4a1d3a"/>
   <text x="70" y="136" style="fill:#25171f;font-family:Georgia,'Iowan Old Style',serif;font-weight:700;font-size:84px">Because I Said So</text>
+  <text x="184" y="180" style="fill:#25171f;font-family:Georgia,'Iowan Old Style',serif;font-size:32px">Iain Frame</text>
   <rect x="72" y="166" width="90" height="6" rx="3" style="fill:#c8741a"/>
   <g transform="translate(30 214) scale(.95)">
   <path class="art-wf" d="M994 34 L1026 34 L1106 348 H914 Z"/>

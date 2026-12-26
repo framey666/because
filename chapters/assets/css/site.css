@@ -469,6 +469,10 @@
   line-height: 1.4;
   color: var(--md-default-fg-color--light);
 }
+.md-typeset .book-byline {
+  margin-top: -0.4em;
+  font-weight: 650;
+}
 .md-typeset h1#because-i-said-so::after {
   content: "";
   display: block;
@@ -661,7 +665,7 @@
   size: A4;
   margin: 16mm 15mm 18mm;
   @bottom-left {
-    content: "Because I Said So";
+    content: "Because I Said So. © Iain Frame, 2026.";
     font: 8pt system-ui, sans-serif;
     color: #555;
   }
