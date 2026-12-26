@@ -2,6 +2,7 @@
 
 Subtitle: Why your security rules exist, and how to prove they work
 Author: Iain Frame
+Licence: all rights reserved
 Status at 26 December 2026: spine, cold open and chapter order agreed. Every chapter is drafted, from the cold open to the close.
 
 ## Suggested project instructions
@@ -74,6 +75,6 @@ The website is built from the chapter files with MkDocs Material, in the same st
 - Names for characters and the heavy rock band (Ellen is settled, and is she/her; Blue's name is provisional, but their pronouns are settled as they/them).
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
 - Before publishing: recheck Cyber Essentials (v3.3, April 2026) and its prices, PCI DSS and the UK GDPR points in Chapter 6. Recheck the computer evidence rule in Chapter 7 too: the government was still considering it in October 2026.
-- Before publishing the website: the licence (it says all rights reserved until this is decided), then `site_url` in `mkdocs.yml`.
+- When to publish the website. It needs `site_url` set in `mkdocs.yml` first.
 - Kindle: pricing and format; open on GitHub from day one or later.
 - Check the licence on the Secure by Design repo before putting it on Kindle.
