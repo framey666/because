@@ -1,6 +1,7 @@
 # Because I Said So: project handover
 
 Subtitle: Why your security rules exist, and how to prove they work
+Author: Iain Frame
 Status at 26 December 2026: spine, cold open and chapter order agreed. Every chapter is drafted, from the cold open to the close.
 
 ## Suggested project instructions
@@ -64,6 +65,7 @@ The website is built from the chapter files with MkDocs Material, in the same st
 
 - To see it: `pip install -r requirements-docs.txt`, then `mkdocs serve`.
 - The subtitle comes from `site_description` in `mkdocs.yml`. If it changes, change it here and in CLAUDE.md too.
+- The author's name comes from `site_author` in `mkdocs.yml`. It's also written out in the copyright line there, the print footer in `site.css` and the link preview picture.
 - A new or renamed chapter also needs its line in the `nav` list in `mkdocs.yml`, and in `chapters/index.md` if the home page links to it.
 - Colours are plum with an amber accent. The drawings are in `chapters/assets/art/`, and are line art only: no photos, AI pictures or logos. Only the guitar is green.
 
@@ -72,6 +74,6 @@ The website is built from the chapter files with MkDocs Material, in the same st
 - Names for characters and the heavy rock band (Ellen is settled, and is she/her; Blue's name is provisional, but their pronouns are settled as they/them).
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
 - Before publishing: recheck Cyber Essentials (v3.3, April 2026) and its prices, PCI DSS and the UK GDPR points in Chapter 6. Recheck the computer evidence rule in Chapter 7 too: the government was still considering it in October 2026.
-- Before publishing the website: author name and licence, neither of which it shows yet, then `site_url` in `mkdocs.yml`.
+- Before publishing the website: the licence (it says all rights reserved until this is decided), then `site_url` in `mkdocs.yml`.
 - Kindle: pricing and format; open on GitHub from day one or later.
 - Check the licence on the Secure by Design repo before putting it on Kindle.
