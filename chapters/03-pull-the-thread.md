@@ -88,13 +88,12 @@ Blue looked at the red logbook, then put the stickers in a drawer.
 
 A control isn't fine because somebody says so. It's fine when the thread holds from end to end: a real threat, something done about it, and recent evidence that it works. Break any link and the answer changes by itself. Nobody has to type it in.
 
-How to get that evidence without anyone filling in a book is Chapter 5. How much of all this is worth paying for is next.
-
 ## What this means for you
 
 | If you are a... | Then... |
 |---|---|
-| Bid manager | Answer with the thread: the threat, what you do about it and how you know. "We comply" is only one card. |
+| Small business owner | You don't need a wall. Write down three things that could shut you for a week, what you do about each, and whose job it is. It's fine if every name is yours. |
+| Security professional | Explain it like this: "The toddler mustn't fall downstairs. So we block the stairs. Today that's a gate. Move to a bungalow and the gate can go, but the toddler's coming with you, and there's a pond." |
 | Risk owner | Pull forwards from your worst risk. If the string stops before a control, that's your next conversation. |
 | Engineer | Before you move or replace a system, find the requirement. That's the part that has to survive. |
 | Support team | When someone leaves, ask who removes their logins. Then ask how you'd know it was done. |

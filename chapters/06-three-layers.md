@@ -2,97 +2,110 @@
 
 Ellen had asked the scanner company one question: if somebody stole one of your three logins, would anyone notice?
 
-The first reply was a certificate. It had a gold border and said the company met ISO/IEC 27001.
+The reply was a certificate. It said *Cyber Essentials*, and it had a tick on it.
 
-Ellen asked again. The second reply was a spreadsheet of 56 security measures from something called the CIS Controls, every one of them ticked.
+Ellen read it properly. Under the company's name, in small type, were the words *Partial organisation*. It took two phone calls to find out which part. The certificate covered head office. The support desk, which held the three logins, wasn't in it.
 
-Ellen asked again, in shorter words. The third reply was an 800-page report comparing the company's computers with something called the CIS Benchmarks. They scored 94%.
+"Are they lying?" asked Blue.
 
-"So would anyone notice?" asked Blue.
+"No. It's all true. It's just the answer to something else."
 
-"It doesn't say."
+"Have we got one?" asked the finance manager.
 
-"Are they lying?"
+There was a pause. The venue took thousands of card payments a week, and knew the names and addresses of everybody who had ever bought a ticket.
 
-Ellen had read all 800 pages, and was in a position to know. "No. It's all true. It's just the answer to something else."
+"We've got a wall," said Blue.
 
 ## Three different questions
 
-Security standards look like rivals until you ask what each one is for. These three do different jobs.
+A business that takes cards and keeps customers' details has three questions to answer.
 
-| Layer | The question it answers | Where to look |
+| Layer | The question it answers | Where it comes from |
 |---|---|---|
-| Govern | Who decides, and why? | ISO/IEC 27001 |
-| Prioritise | What should we do first? | CIS Controls |
-| Configure | How exactly should it be set? | CIS Benchmarks |
+| The basics | Have we locked the doors and windows? | Cyber Essentials |
+| The cards | Is card data safe, or better still, not here? | PCI DSS, the card industry's rules |
+| The people | Are we looking after what we know about our customers? | UK data protection law (UK GDPR) |
 
-The stack is my arrangement, not something the standards ask for, and they overlap at the edges. You could put other standards in each slot. What matters is having an answer to all three questions, and knowing which one you've just been given.
+The first is usually your choice, unless a customer insists. The second is in the contract with whoever handles your card payments. The third is the law. Bigger organisations add more layers on top,[^1] but nobody gets to skip these.
 
-Every Bond has an army of people behind the agent. M decides whether the mission is worth it, and answers for it afterwards. Somebody works out which three gadgets will fit in the car. Q makes sure the ejector seat is wired to the right button.
+## The basics
 
-So Blue put the three logins on the wall and took them down through the layers.
+Cyber Essentials is a scheme backed by the UK government. It asks for five things, and none of them will surprise you:
 
-## Govern: who decides, and why?
+1. **Firewalls.** Put a barrier between your computers and the internet.
+2. **Secure settings.** Change the passwords things came with, and remove what you don't use.
+3. **Updates.** Fix serious holes within 14 days of the fix coming out.
+4. **Access.** Give logins only to people who need them, and ask for a second step, such as a code on a phone, wherever a cloud service offers one.
+5. **Malware protection.** Stop harmful software from running.
 
-ISO/IEC 27001 is a standard for running security, not a shopping list. It asks you to work out your risks, decide what to do about each one, give it an owner and keep checking. It does come with a list of 93 controls, but as a prompt, in case you've forgotten something. You must write down why you need each control you've chosen, and why you've left out any of the 93.[^1]
+You answer a set of questions, somebody senior signs to say the answers are true, and an assessor marks them. It costs from £320 plus VAT for the smallest firms, and lasts a year. The questions are free to read, so you can find out what you'd fail before you pay anyone.[^2]
 
-"That's the wall," said Blue, rather pleased.
+Ellen started that afternoon. One question asked whether every account was still needed. Of the scanner company's three logins, one had last been used on the day the scanners were installed. Ellen switched it off. The cheapest login to protect is one you haven't got.
 
-It is, near enough. You can also use the standard without ever buying the certificate.
-
-If somebody sends you theirs, read the scope, which says what was looked at. This one covered designing scanners at head office. The support desk, which held the three logins, wasn't mentioned.
-
-Then came the awkward part. The scanner company thought the venue looked after those logins. The venue thought the scanner company did.
+"And who looks after the other two?" asked Blue. The scanner company thought the venue did. The venue thought the scanner company did.
 
 "We let them in," said the finance manager. "They're ours."
 
 Ellen's name went on the card.
 
-## Prioritise: what first?
-
-The CIS Controls are published by the Center for Internet Security, a non-profit. There are 18 of them, split into 153 smaller jobs called safeguards. Nobody can do 153 things first, so 56 are marked as the place to start, for organisations of any size.[^2]
-
-Two of those 56 fitted Ellen's problem. Keep a list of every account. Switch off any that nobody has used for 45 days.
-
-One of the three logins had last been used on the day the scanners were installed. Ellen switched it off. No alert, no budget, no meeting. The cheapest login to protect is one you haven't got.
-
-That order is still somebody else's guess at your risks. It's a good guess, but they've never met you. Collecting logs is in the 56. Reviewing them for signs of trouble comes later. The venue's alert had jumped that queue, because a stranger had already spent a day inside Ellen's login. If you haven't got a reason like that, start with the 56.
-
-## Configure: how exactly?
-
-"Lock down the laptops" is not an instruction. Lock what, after how long, on which version?
-
-The CIS Benchmarks go down to that level. Each one covers a particular product and goes through it setting by setting. The ones for Windows, for example, say that a computer left alone should lock itself within 15 minutes.[^3]
-
-Blue liked that so much that every Windows computer in the building had it by lunchtime. At ten to eight that night, the screen by the stage that shows the running order locked itself. The support act, who had been told to stop when the screen said so, played for another quarter of an hour. They said it was their best gig yet.
-
-A benchmark is a very good default, written by people who don't know which of your computers is a clock. So take the setting unless you have a reason not to, and treat each exception like any other decision:
-
-> *Stage screen doesn't lock. It has to be readable all night. It shows the running order and can't open anything else. Owner: Blue. Look again if we use it for anything more.*
-
-A list of exceptions like that tells you more than 94% does. The scanner company couldn't say what was in its missing 6%.
-
-The two logins left on the wall came down to a setting as well. When the scanners went in, somebody had opened a second way to sign in, just for them, to get the job finished. It was meant to last a week. The alert only watched the front door, and this was round the side.
+Another question asked how people signed in. When the scanners went in, somebody had opened a second way in, just for them, to get the job finished. It wanted a password and nothing else, and the venue's alert only watched the front door.
 
 Ellen moved both logins to the front door and shut the other one. It took four clicks and one very nervous phone call.
 
-## All the way down
+## Somebody else tries the handles
 
-Each layer can look perfect while the one below it is empty. The scanner company had a certificate on the wall and a login nobody had touched since installation.
+So far, that's only the venue's word for it. Cyber Essentials Plus asks for the same five things, but somebody from outside comes and tests a sample of your computers to see whether they're true.
 
-It fails the other way up, too. You can set every computer by the book and still have nobody who can say which ones matter.
+The first certificate says "it's on". Plus is the soundcheck. Start with the first, and pay for Plus when a customer asks for it, or when being wrong would cost you more than the test.
 
-So take one real thing, such as a login, a laptop or a supplier, and follow it down. Who owns it, and what's the risk? What comes first? What is it actually set to? Then come back up. If the setting changed tonight, would the owner find out? At the venue, three logins turned up a missing owner, a dead account and a side door.
+Both are a photograph of one day, so ask two things of any certificate, including your own: what did it cover, and when?
+
+## Where the basics stop
+
+"So if we pass," said the finance manager, "last month couldn't happen again?"
+
+Ellen went back through the questions. They didn't ask whether a second person approves a new payout account. They didn't ask whether anything rings when a login behaves oddly. Backups were recommended, but you could pass without one.
+
+That isn't a fault. The scheme is meant to stop common attacks, and it was written by people who have never met you. Your own worst risk may need something that isn't on the list, which is why you still need the wall.
+
+## The cards
+
+The next morning Ellen opened the bottom drawer of the box office and found a notebook.
+
+It had been started by someone long gone, for bookings taken over the phone. It had names, card numbers, expiry dates and, in a neat column down the side, the three digits from the back.
+
+"That's not a computer," said Blue, hopefully.
+
+It didn't matter. The card rules cover card details wherever you put them, and those three digits must never be kept once the payment has gone through.[^3] The guard, who had some experience of ending books, took it to the shredder.
+
+The best way to protect card details is not to have any. Let a payment company take the card on its own machine or its own web page, so that the number never touches yours. That makes your job much smaller, but it doesn't make it disappear. You still have to choose a company that follows the rules, check once a year that it still does, and make sure nobody has tampered with the card readers. There's a form to fill in as well. Your payment company will tell you which one, and may already have done, in an email you ignored.
+
+## The people
+
+You can hand over the cards. You can't hand over the customers. Names, addresses and what somebody came to see are yours to look after, even when they sit on another company's computers.
+
+The law doesn't give you a list. It asks for security that suits the risk, which should sound familiar, and expects you to test that it works.[^4]
+
+And there's a clock. If personal details are lost, stolen or seen by the wrong person, you have 72 hours from finding out to tell the regulator, unless it's unlikely to put anyone at risk.
+
+"Did we tell them about my login?" asked Ellen.
+
+Nobody had thought about it. Ellen went back through the records, which showed that the stranger had opened the payouts page and nothing else. No customers to warn, then. But they'd found that out weeks late, and by luck.
+
+They wrote down what they'd checked and what they'd decided, because the law wants that as well. Then Blue added a line to the card on the back of the duty phone, under *lock the account*: *What could they see? Start the clock.*
+
+Every Bond has an army of people behind the agent. One of them has to ring the people whose cars he borrowed.
 
 ## What this means for you
 
 | If you are a... | Then... |
 |---|---|
-| Bid manager | Work out which layer the question is about before you attach the certificate. Give the scope as well as the logo. |
-| Risk owner | Ask to see the exceptions, not the score. Each needs a reason and a name, and some of the names will be yours. |
-| Engineer | Start from the benchmark, not a blank page. Test it somewhere that isn't the stage. |
+| Small business owner | Read the free Cyber Essentials questions and mark the ones you'd fail. Then look in your drawers for card numbers. |
+| Security professional | Explain it like this: "An MOT says the van was roadworthy that day. It doesn't say who's looking after the parcels, and it can't stop you leaving the keys in it." |
+| Risk owner | Ask which of the three questions a certificate answers, and what it left out. The gaps need your name on them. |
+| Engineer | Turn on automatic updates and the second sign-in step everywhere you can. Write down where you can't. |
 | Support team | When a secure setting stops people working, report it. Don't quietly switch it off. |
-| Architect | For each important system, be able to name the owner, the priorities and the settings. Look for the layer nobody claims. |
+| Architect | Keep card details out of your systems altogether. What you never hold, you never have to protect. |
 
 On Monday the scanner company's engineer pulled into a lay-by and, by arrangement, signed in with one login and then the other. The duty phone rang twice. Blue had each account locked within three minutes.
 
@@ -106,6 +119,7 @@ Blue looked at Ellen. Ellen looked at the guard.
 
 "Don't look at me," said the guard. "I've given up lists."
 
-[^1]: ISO/IEC 27001:2022, *Information security management systems: Requirements*, clause 6.1.3 and Annex A.
-[^2]: Center for Internet Security, [CIS Critical Security Controls Implementation Group 1](https://www.cisecurity.org/controls/implementation-groups/ig1). The figures are for version 8.1. The two safeguards are 5.1 and 5.3; collecting and reviewing logs are 8.2 and 8.11.
-[^3]: Center for Internet Security, [CIS Benchmarks FAQ](https://www.cisecurity.org/cis-benchmarks/cis-benchmarks-faq). The Windows setting is "Interactive logon: Machine inactivity limit", 900 seconds or fewer.
+[^1]: Often ISO/IEC 27001, a standard for deciding who owns each risk and why each control is there. The CIS Controls and CIS Benchmarks then help with what to do first and exactly how to set it up.
+[^2]: National Cyber Security Centre, [Cyber Essentials: Requirements for IT Infrastructure v3.3](https://www.ncsc.gov.uk/sites/default/files/2026-11/Cyber-Essentials-Requirements-for-IT-Infrastructure-v3-3.pdf), April 2026. Prices and the questions come from [IASME](https://iasme.co.uk/cyber-essentials/), which runs the scheme, as at December 2026. The 14 days apply to updates the supplier calls critical or high risk, or that score 7 or more out of 10 on the usual severity scale (CVSS v3).
+[^3]: PCI Security Standards Council, [FAQ 1319](https://www.pcisecuritystandards.org/faqs/1319/), on requirement 3.3.1.2 of PCI DSS, and [FAQ 1092](https://www.pcisecuritystandards.org/faqs/1092/), on businesses that hand all their card payments to somebody else.
+[^4]: UK GDPR, [Article 32](https://www.legislation.gov.uk/eur/2016/679/article/32) on security and [Article 33](https://www.legislation.gov.uk/eur/2016/679/article/33) on telling the regulator. The regulator is the Information Commission, which took over from the Information Commissioner's Office in 2026.

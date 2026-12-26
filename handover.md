@@ -1,7 +1,7 @@
 # Because I Said So: project handover
 
 Subtitle: Cyber security assurance you can trace, measure and run at machine speed
-Status at 23 December 2026: spine, cold open and chapter order agreed. No chapters drafted.
+Status at 26 December 2026: spine, cold open and chapter order agreed. Chapters 1 to 6 merged, Chapter 7 in review.
 
 ## Suggested project instructions
 
@@ -11,7 +11,8 @@ Act as co-author and critical editor. UK English, plain and punchy, with humour.
 
 - No reason, no control. No evidence, no assurance.
 - Assurance status should be derived from traceable facts, not typed in.
-- Readers: bid managers, risk owners, engineers, support teams and architects. Sector-agnostic.
+- Readers: small business owners, security professionals, risk owners, engineers, support teams and architects. Sector-agnostic.
+- It does two jobs. It helps small business owners understand risks they already carry, and it gives techies analogies for explaining those risks to everyone else.
 - Readable in a couple of sittings.
 
 ## Spine
@@ -39,15 +40,19 @@ Threat > Risk > Requirement > Control > Implementation > Evidence > Measurement,
 | Do | 9. Monday morning | Pick one control and ask why | Short |
 | Close | The first chord | The auditor asks again and gets an answer | Short |
 
-Every chapter returns to the venue and ends with "what this means for you" by role.
+Every chapter returns to the venue and ends with "what this means for you" by role, starting with the small business owner. The security professional's row is an analogy to borrow.
 
 ## Notes for chapters
 
 - 1: an auditor asks why there is a paper logbook for a server room that no longer exists.
 - 2: cite the AI Security Institute evaluation of Claude Mythos Preview (13 April 2026), not vendor commentary.
-- 6: keep it sector-neutral, not defence. Govern with ISO/IEC 27001, prioritise with CIS Controls, configure with CIS Benchmarks.
+- 6: keep it sector-neutral, not defence. The three layers are the basics (Cyber Essentials, with Plus as the outside test), card data (PCI DSS) and personal data (UK GDPR). Say where Cyber Essentials stops: it doesn't require backups, alerts or a second person on payout changes.
 - 8: avoid vendor buzzwords, including the zero trust label in headings.
 - Running idea: every Bond has an army of people behind the agent.
+
+## Analogies used
+
+One per chapter, so none repeats: 1, insuring a car you sold. 2, bank statement or card alert. 3, stair gate. 4, bike lock. 5, smoke alarm. 6, the van's MOT. 7, a dog that barks at burglar and postman alike. 8, how a corner shop protects its whisky.
 
 ## Cold open (first draft)
 
@@ -78,5 +83,6 @@ Nobody cheered for the dual approval rule. Nobody ever does. That's rather the p
 - Names for characters and the heavy rock band (Ellen is settled; Blue's name is provisional, but their pronouns are settled as they/them).
 - Later chapter: why sign-in protection failed, and phishing-resistant MFA.
 - Writing in a new personal GitHub repo; Quarto for PDF and e-book.
+- Before publishing: recheck Cyber Essentials (v3.3, April 2026) and its prices, PCI DSS and the UK GDPR points in Chapter 6.
 - Kindle: pricing and format; open on GitHub from day one or later.
 - Check the licence on the Secure by Design repo before putting it on Kindle.
