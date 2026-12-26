@@ -40,7 +40,7 @@ That didn't make the gap on the set list go away. So Ellen read the settings pag
 | Send the alerts we already pay for to the duty phone | £1,500 | £9,500 |
 | Pay someone to watch round the clock | £48,000 | £17,000 |
 
-The £1,500 is for setting it up and dealing with false alarms. They guessed it would halve the risk, because it'll miss things, and at four in the morning so will Blue.
+The £1,500 is for setting it up and dealing with false alarms. They guessed it would halve the risk, because it'll miss things, and at four in the morning so will Blue. The company, they guessed, would catch nine in ten.
 
 The expensive option is better. But it costs £46,500 more, and takes away only another £7,500 of risk.
 
