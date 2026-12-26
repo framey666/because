@@ -4,7 +4,7 @@ Ellen had asked the scanner company one question: if somebody stole one of your 
 
 The reply was a certificate. It said *Cyber Essentials*, and it had a tick on it.
 
-Ellen read it properly. Under the company's name, in small type, it said *Partial organisation*. The certificate covered head office. The support desk, which held the three logins, wasn't in it.
+She read it properly. Under the company's name, in small type, it said *Partial organisation*. The certificate covered head office. The support desk, which held the three logins, wasn't in it.
 
 "Are they lying?" asked Blue.
 
@@ -40,21 +40,21 @@ You answer some questions, somebody senior signs to say it's all true, and an as
 
 With Cyber Essentials Plus, somebody from outside tests a sample of your computers to see whether it really is. Pay for it when a customer asks, or when being wrong would cost you more than the test.
 
-Ellen started on the questions that afternoon. One asked whether every account was still needed. Of the scanner company's three logins, one had last been used on the day the scanners were installed. Ellen switched it off. The cheapest login to protect is one you haven't got.
+Ellen started on the questions that afternoon. One asked whether every account was still needed. Of the scanner company's three logins, one had last been used on the day the scanners were installed. She switched it off. The cheapest login to protect is one you haven't got.
 
 Nobody was looking after the other two. The scanner company thought the venue was, and the venue thought the scanner company was. Ellen's name went on the card.
 
 Another asked whether signing in took a second step. The venue's system offered one, and it was switched off.
 
-Ellen read that twice. The fake page in the week of the gig had stolen one password, and one password was all the thief needed. With the second step on, it wouldn't have been enough.[^3]
+She read that twice. The fake page in the week of the gig had stolen one password, and one password was all the thief needed. With the second step on, it wouldn't have been enough.[^3]
 
 "So it wasn't just me," said Ellen.
 
 "It was never just you," said Blue.
 
-Ellen switched it on, and gave everybody until the end of the month to set it up. Most did it that day. The finance manager said they'd get round to it.
+She switched it on, and gave everybody until the end of the month to set it up. Most did it that day. The finance manager said they'd get round to it.
 
-That left the scanners, which had their own way in. It never asked for a second step, and the venue's alert only watched the front door. Ellen moved both logins to the front door and shut the other one. It took four clicks and one very nervous phone call.
+That left the scanners, which had their own way in. It never asked for a second step, and the venue's alert only watched the front door. She moved both logins to the front door and shut the other one. It took four clicks and one very nervous phone call.
 
 ## Where the basics stop
 
