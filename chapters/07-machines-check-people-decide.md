@@ -28,7 +28,7 @@ Blue read the last line twice. The card on the wall said that leavers' logins go
 
 The machine had caught a real miss on its first night. It had also come within a tick of locking out the guard. To the machine, the two looked identical.
 
-Think of a smoke alarm. It's better than you at noticing smoke, and it never sleeps. But it can't tell burnt toast from a house fire. You find out by going into the kitchen.
+Think of a dog. It hears things you don't, and it never quite sleeps. But it barks at the burglar and the postman in exactly the same voice. Somebody still has to go to the door.
 
 That's the split: **machines check, people decide.**
 
@@ -38,7 +38,7 @@ Blue removed the supervisor. Ellen gave the machine two more lists: the security
 
 You decide once, write down the reason, and the machine applies it every night.
 
-That matters because people run out of attention. An alarm that goes off at every slice of toast ends up in a drawer with its battery out. Send Blue 40 things a day to approve and by Friday Blue will approve all 40, including the one from the attacker.
+That matters because people run out of attention. When a dog barks at every passing leaf, you stop getting up, and that includes the night of the burglar. Send Blue 40 things a day to approve and by Friday Blue will approve all 40, including the one from the attacker.
 
 So keep the pile small, and count how often somebody says no. If it's never, nobody is reading.
 
@@ -46,7 +46,7 @@ So keep the pile small, and count how often somebody says no. If it's never, nob
 
 "Fine," said Blue. "But if it sees something odd at four in the morning, I'd like it to do more than write a report."
 
-A smoke alarm only makes a noise. A sprinkler does something about it, and we let it, because a wet carpet is cheaper than a fire. So they asked two questions about each job: what does it cost if the machine is wrong, and can we undo it?
+You let a dog bark at anyone, because a bark does no harm. You don't let it choose who to bite. So they asked two questions about each job: what does it cost if the machine is wrong, and can we undo it?
 
 | Job | Who | Why |
 |---|---|---|
@@ -71,7 +71,7 @@ The empty report on Thursday had pleased everybody except the guard.
 
 "I used to hand in one of those every night," said the guard. "Nothing to report. Doesn't mean I'd looked."
 
-A smoke alarm has a test button for exactly this. So Ellen made one: a login that couldn't open anything, in the name of J. Bond, and left it off the staff list on purpose. Every morning, the report should complain about Bond. If it doesn't, nobody can say whether the machine looked.
+If the postman comes every morning and one day the dog says nothing, you check on the dog. So Ellen gave the machine a postman. She set up a login that couldn't open anything, in the name of J. Bond, and left it off the staff list on purpose. Every morning, the report should complain about Bond. If it doesn't, nobody can say whether the machine looked.
 
 That catches a machine that has stopped. One that is confidently wrong does far more harm.
 
@@ -94,7 +94,7 @@ You don't need a program to start. Once a month, print two lists: the people who
 | If you are a... | Then... |
 |---|---|
 | Small business owner | Compare your two lists this week. If someone else looks after your computers, ask what they check and who they ring. |
-| Security professional | Explain it with the smoke alarm. Then ask which alarms your people have stopped hearing. |
+| Security professional | Explain it like this: a dog barks at the burglar and the postman. Let it bark. Don't let it decide who to bite. |
 | Risk owner | Sign for what the machine may do alone. If it gets it wrong, that decision is yours, not the machine's. |
 | Engineer | Automate the check before you automate the action. Run it for a while and see who it would have sacked. |
 | Support team | Know how to undo whatever the machine does, and who can say so at four in the morning. |
