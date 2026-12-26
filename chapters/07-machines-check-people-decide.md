@@ -63,7 +63,7 @@ It was. So the exception got a condition: on show nights, Blue carries the phone
 
 You might have chosen differently. But people made that choice, in daylight, and wrote down why. The machine acts in a second on a decision that took an afternoon.
 
-Every Bond has an army of people behind the agent. Q's car can do remarkable things to the car behind, but nobody lets it hand out the licence to kill.
+Q's car can do remarkable things to the car behind, but nobody lets it hand out the licence to kill.
 
 ## Who checks the machine?
 

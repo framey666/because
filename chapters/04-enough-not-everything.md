@@ -74,7 +74,7 @@ There are three places where the sum shouldn't have the last word.
 
 **When you don't have a choice.** The law and your contracts set a floor. If you take cards or keep customers' details, you're already standing on it, and Chapter 6 shows where it is. You can look for a cheaper way to meet it, but you can't use the sum to dig underneath.
 
-So enough isn't always cheap. Every Bond has an army of people behind the agent, and one of them signs off the Aston Martin. They don't order one for the canteen.
+So enough isn't always cheap. Somebody in Bond's army signs off the Aston Martin. They don't order one for the canteen.
 
 ## Say no in writing
 

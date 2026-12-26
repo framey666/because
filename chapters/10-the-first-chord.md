@@ -32,11 +32,13 @@ Next to it was that morning's report from the machine. "Who's J. Bond?"
 
 "Nobody," said Ellen. "We only worry when Bond's missing."
 
-The finance manager had been standing beside a framed certificate, waiting for it to be noticed. *Cyber Essentials Plus. Whole organisation.* The venue had failed at the first go, thanks to a tablet behind the bar that nobody had updated since it was unwrapped.
+The finance manager had been standing beside a framed certificate, waiting for it to be noticed. *Cyber Essentials Plus. Whole organisation.* The venue had failed at the first go, thanks to a tablet behind the bar that nobody had updated since it was unwrapped. The scanner company had a new certificate too, and this one covered the support desk.
 
-The auditor read the small type. "This is from April. What about now?"
+The auditor read the small type on the venue's certificate. "This is from April. What about now?"
 
 Ellen held up the report again. "That's from three o'clock this morning."
+
+The next card was about round-the-clock watching. The finance manager had redone the sum after three months. With the second step on for everybody, the alert hadn't caught another stolen login. So the answer was still no, and the next date was already on the card.
 
 The auditor nodded, and pointed at the card about backups. The screen beside it said *We don't know*.
 
@@ -73,7 +75,9 @@ Every Bond has an army of people behind the agent. If you run a small business, 
 | Support team | Keep the card on the back of the phone up to date. On the night, that's the bit that counts. |
 | Architect | Make sure a stranger could get from any control to its reason without having to ring you. |
 
-Doors opened at seven, and the queue went round the block. At ten past eight Blue was outside the hall with the duty phone in one hand and no pizza in the other.
+Doors opened at seven, and the queue went round the block. At the merch stall, the T-shirt maker was running out of mediums and telling anyone who'd listen about card number nine.
+
+At ten past eight Blue was outside the hall with the duty phone in one hand and no pizza in the other.
 
 The phone was quiet. A year ago that would have told them nothing. But they'd made it ring on Monday, so tonight quiet was worth having.
 

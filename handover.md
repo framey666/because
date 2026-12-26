@@ -50,8 +50,9 @@ Every chapter after the cold open returns to the venue and ends with "what this 
 - 6: keep it sector-neutral, not defence. The three layers are the basics (Cyber Essentials, with Plus as the outside test), card data (PCI DSS) and personal data (UK GDPR). Say where Cyber Essentials stops: it doesn't require backups, alerts or a second person on payout changes.
 - 6 and 7: how the logins were beaten. The venue's sign-in system offered a second step, but it was switched off, so the password Ellen typed into the fake page was enough. Ellen switches it on in Chapter 6 with a deadline of the end of the month. The finance manager hasn't set theirs up when their login is used at 04:12 in Chapter 7. How that password got out stays unknown. Phishing-resistant sign-in (passkeys) is a footnote in Chapter 6.
 - 8: avoid vendor buzzwords, including the zero trust label in headings.
-- The close (chapters/10-the-first-chord.md) is set a year after the gig. The band is back, and the venue has passed Cyber Essentials Plus at the second go. The backup check says "we don't know", on purpose.
-- Running idea: every Bond has an army of people behind the agent.
+- The close (chapters/10-the-first-chord.md) is set a year after the gig. The band is back, and the venue has passed Cyber Essentials Plus at the second go. The backup check says "we don't know", on purpose. It also ties up the scanner company's certificate, the round-the-clock watching decision (still no) and the T-shirt maker (on card number nine).
+- 9: the T-shirt maker's card covers the drawer, the phone and a nightly copy of the laptop.
+- Running idea: every Bond has an army of people behind the agent. Use that sentence word for word only in Chapters 2 and 8 and the close. Chapters 4, 5, 7 and 9 make a shorter Bond joke instead.
 
 ## Analogies used
 

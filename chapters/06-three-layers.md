@@ -92,8 +92,6 @@ Nobody had thought about it. The records showed that the stranger had opened the
 
 They wrote down what they'd checked and decided, because the law wants that too. Then Blue added a line to the card on the back of the duty phone, under *lock the account*: *What could they see? Start the clock.*
 
-Every Bond has an army of people behind the agent. One of them has to ring the people whose cars he borrowed.
-
 ## What this means for you
 
 | If you are a... | Then... |
