@@ -2,7 +2,7 @@
 
 The machine's first act was to try to sack the guard.
 
-It took Ellen most of Tuesday to set up. Every night at three, a small program would compare the staff list with the login list and report any name that was only on the second. Then it would compare every computer's settings with the ones they'd chosen.
+It took Ellen most of Tuesday to set up. Every night at three, a small program would compare the staff list with the login list and report any name that was only on the second. Then it would do the same for the settings on every computer.
 
 On Wednesday morning there were four names on the report.
 
@@ -18,8 +18,7 @@ The machine was right about all four. None of them was on the staff list.
 
 | Name | What the machine knew | What a person knew |
 |---|---|---|
-| Scanner login 1 | Not on the staff list | It's a supplier. Ellen owns it. |
-| Scanner login 2 | Not on the staff list | Same again. |
+| Two ticket scanner logins | Not on the staff list | They belong to a supplier. Ellen looks after them. |
 | The guard | Not on the staff list | Works for a security firm, and is standing right here. |
 | A bar supervisor | Not on the staff list | Left on Friday. |
 
@@ -27,32 +26,31 @@ Blue read the last line twice. The card on the wall said that leavers' logins go
 
 "I was going to do that," said Blue.
 
-The machine had caught a real miss on its first night. It had also come within a tick of locking out the guard. On the facts it had, the two cases were identical.
+The machine had caught a real miss on its first night. It had also come within a tick of locking out the guard. To the machine, the two looked identical.
 
-A check can tell you that two things don't match. It can't tell you what that means, unless somebody has already told it. That's the line this chapter draws: **machines check, people decide.**
+Think of a smoke alarm. It's better than you at noticing smoke, and it never sleeps. But it can't tell burnt toast from a house fire. You find out by going into the kitchen.
+
+That's the split: **machines check, people decide.**
 
 ## Decide once
 
-Blue removed the supervisor. Ellen gave the machine two more lists: the security firm's people, and suppliers' logins with a named owner. The stage screen had never come up at all, because its exception was already written down. On Thursday the report was empty.
+Blue removed the supervisor. Ellen gave the machine two more lists: the security firm's people, and suppliers' logins with a named owner. On Thursday the report was empty.
 
-That's judgement well spent. You decide once, write down the reason, and the machine applies it every night. If the same question comes back every morning, nobody has really decided it.
+You decide once, write down the reason, and the machine applies it every night.
 
-It matters because attention runs out. Send Blue 40 things a day to approve and by Friday Blue will approve all 40, including the one from the attacker. A person who always says yes is a slow machine with a pension.
+That matters because people run out of attention. An alarm that goes off at every slice of toast ends up in a drawer with its battery out. Send Blue 40 things a day to approve and by Friday Blue will approve all 40, including the one from the attacker.
 
-So keep the pile small, and count how often somebody says no. If it's never, either the rule could do the job or nobody is reading.
+So keep the pile small, and count how often somebody says no. If it's never, nobody is reading.
 
 ## What it may do alone
 
 "Fine," said Blue. "But if it sees something odd at four in the morning, I'd like it to do more than write a report."
 
-That was fair. Blue's best time for locking an account was three minutes, and that was awake.
-
-So they asked two questions about each thing the machine might do. What does it cost if it's wrong? And can we undo it?
+A smoke alarm only makes a noise. A sprinkler does something about it, and we let it, because a wet carpet is cheaper than a fire. So they asked two questions about each job: what does it cost if the machine is wrong, and can we undo it?
 
 | Job | Who | Why |
 |---|---|---|
-| Compare the lists and settings | Machine, every night | It doesn't get bored |
-| Lock an account after an odd sign-in | Machine, at once, then ring Blue | If it's wrong, someone is cross until Blue unlocks it |
+| Lock an account after an odd sign-in | Machine, at once, then it rings Blue | If it's wrong, someone is cross until Blue unlocks it |
 | Remove a login for good | Person | Hard to undo, and it might be the guard |
 | Change where the money goes | Two people | You may never see it again |
 | Live with a risk | The person who owns it | A machine can't be sorry |
@@ -63,9 +61,9 @@ Then Ellen thought about ten to seven on a show night, with four thousand people
 
 It was. So the exception got a condition: on show nights, Blue carries the phone and nothing else. No pizza.
 
-You could argue with that choice, and that's the beauty of it. People made it, in daylight, and wrote the reason next to it. The machine acts in a second on a decision that took an afternoon.
+You might have chosen differently. But people made that choice, in daylight, and wrote down why. The machine acts in a second on a decision that took an afternoon.
 
-Every Bond has an army of people behind the agent. Q's car can do remarkable things to the car behind. But nobody in that building lets the car hand out the licence to kill.
+Every Bond has an army of people behind the agent. Q's car can do remarkable things to the car behind, but nobody lets it hand out the licence to kill.
 
 ## Who checks the machine?
 
@@ -73,29 +71,30 @@ The empty report on Thursday had pleased everybody except the guard.
 
 "I used to hand in one of those every night," said the guard. "Nothing to report. Doesn't mean I'd looked."
 
-So Ellen made a login that couldn't open anything, in the name of J. Bond, and left it off the staff list on purpose. Every morning, the report should complain about Bond. If it does, the machine looked. If it doesn't, the answer is "we don't know", however clean the page.
+A smoke alarm has a test button for exactly this. So Ellen made one: a login that couldn't open anything, in the name of J. Bond, and left it off the staff list on purpose. Every morning, the report should complain about Bond. If it doesn't, nobody can say whether the machine looked.
 
-That catches a machine that has stopped. A machine that is confidently wrong is much more dangerous, and for that you need people who are allowed to say so.
+That catches a machine that has stopped. One that is confidently wrong does far more harm.
 
-Hundreds of people who ran Post Office branches in the UK were wrongly convicted on evidence that was false, because of faults in an accounting system called Horizon. In England and Wales, the courts presumed that a computer was working properly unless someone could show that it wasn't.[^1] That's a hard thing to show from behind a shop counter.
+Hundreds of people who ran Post Office branches in the UK were wrongly convicted on evidence that was false, because of faults in an accounting system called Horizon. In England and Wales, the courts assumed that a computer was working properly unless someone could show that it wasn't.[^1] That's hard to do from behind a shop counter.
 
-So before a machine's answer counts against somebody, that person must be able to see the facts behind it, and take them to a human who can overrule it. The guard got that by leaning over. Most people need it designed in.
+So before a machine's answer counts against somebody, let them see the facts behind it, and give them a human who can overrule it. The guard got both by leaning over.
 
-## Ask it to show its working
-
-Blue had also asked an AI assistant whether the venue's logins were in good order. It wrote four reassuring paragraphs.
+The same goes for a machine with lovely manners. Blue had asked an AI assistant whether the venue's logins were in good order, and got four reassuring paragraphs.
 
 "Had it seen the logins?" asked Ellen.
 
-It hadn't. That's a green sticker with better grammar.
+It hadn't. That's a green sticker with better grammar. Treat it like a tip from a well-read stranger, and go and look.
 
-AI is good at reading a long report, suggesting a rule or pointing at something strange. Treat what it says as a tip, and go and look. Give the checking itself to something that follows a written rule and shows which facts it used, so that anyone can run it again and get the same answer.
+## If you haven't got an Ellen
+
+You don't need a program to start. Once a month, print two lists: the people who work for you, and the people who can sign in to your email, your bank and your website. Cross off the matches. Whoever is left over is either a guard or a problem.
 
 ## What this means for you
 
 | If you are a... | Then... |
 |---|---|
-| Bid manager | Don't just say "automated". Say what is checked, how often, and who decides when it finds something. |
+| Small business owner | Compare your two lists this week. If someone else looks after your computers, ask what they check and who they ring. |
+| Security professional | Explain it with the smoke alarm. Then ask which alarms your people have stopped hearing. |
 | Risk owner | Sign for what the machine may do alone. If it gets it wrong, that decision is yours, not the machine's. |
 | Engineer | Automate the check before you automate the action. Run it for a while and see who it would have sacked. |
 | Support team | Know how to undo whatever the machine does, and who can say so at four in the morning. |
