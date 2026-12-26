@@ -68,6 +68,7 @@ The website is built from the chapter files with MkDocs Material, in the same st
 - The subtitle comes from `site_description` in `mkdocs.yml`. If it changes, change it here and in CLAUDE.md too.
 - The author's name comes from `site_author` in `mkdocs.yml`. It's also written out in the copyright line there, the print footer in `site.css` and the link preview picture.
 - A new or renamed chapter also needs its line in the `nav` list in `mkdocs.yml`, and in `chapters/index.md` if the home page links to it.
+- The home page calls the book a one-hour read: about 12,500 words at 240 a minute, with time for tables and footnotes. Change the caption in `chapters/index.md` if the length changes much.
 - Colours are plum with an amber accent. The drawings are in `chapters/assets/art/`, and are line art only: no photos, AI pictures or logos. Only the guitar is green.
 
 ## Open items
