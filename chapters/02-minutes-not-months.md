@@ -60,7 +60,9 @@ Blue was quick because the slow thinking had been done months before, by someone
 
 So decide early what gets blocked, who can block it, and that they won't be in trouble if they're wrong. Let machines do the watching, since they don't get bored.
 
-The institute's own advice in April was gloriously dull: install updates, control access, configure things properly, and keep logs, which are a computer's diary of who did what. Most of that is in Cyber Essentials, a UK scheme for getting the basics right, which we'll meet in Chapter 6. Every Bond has an army of people behind the agent, and somebody in it is doing the updates.
+The institute's own advice in April was gloriously dull: install updates, control access, configure things properly, and keep logs, which are a computer's diary of who did what. Most of that is in Cyber Essentials, a UK scheme for getting the basics right, which we'll meet in Chapter 6.
+
+Every Bond has an army of people behind the agent. Somebody books the flights, charges the watch and installs the updates. Nobody makes a film about them, but it would be a very short film without them.
 
 ## What this means for you
 
