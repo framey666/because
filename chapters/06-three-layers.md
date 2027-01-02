@@ -36,7 +36,7 @@ Cyber Essentials is a scheme backed by the UK government. It asks for five thing
 4. **Access.** Give logins only to people who need them. Ask for a second step, such as a code on a phone, wherever a cloud service offers one.
 5. **Malware protection.** Stop harmful software from running.
 
-You answer some questions, somebody senior signs to say it's all true, and an assessor marks them. It costs from £320 plus VAT for the smallest firms, and lasts a year. The questions are free to read, so you can see what you'd fail before you pay. Funding for smaller businesses comes and goes too, so check whether you qualify for a discount before you buy.[^2]
+You answer some questions, somebody senior signs to say it's all true, and an assessor marks them. It costs from £320 plus VAT for the smallest firms, and lasts a year. The questions are free to read, so you can see what you'd fail before you pay. Funding for smaller businesses comes and goes, so check whether you qualify for a discount before you buy.[^2]
 
 With Cyber Essentials Plus, somebody from outside tests a sample of your computers to see whether your answers are true. Pay for it when a customer asks, or when being wrong would cost you more than the test.
 

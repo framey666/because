@@ -63,7 +63,7 @@ It was. So the exception got a condition: on show nights, Blue carries the phone
 
 You might have chosen differently. But people made that choice, in daylight, and wrote down why. The machine acts in a second on a decision that took an afternoon.
 
-Q's car can do remarkable things to the car behind, but nobody lets it hand out the licence to kill.
+Bond's car can do remarkable things to the car behind, but nobody lets it hand out the licence to kill.
 
 ## Who checks the machine?
 
@@ -75,7 +75,7 @@ If the postman comes every morning and one day the dog says nothing, you check o
 
 That catches a machine that has stopped. One that is confidently wrong does far more harm.
 
-Hundreds of people who ran Post Office branches in the UK were wrongly convicted on evidence that was false, because of faults in an accounting system called Horizon. In England and Wales, the courts assumed that a computer was working properly unless someone could show that it wasn't. They still do.[^1] That's hard to do from behind a shop counter.
+Hundreds of people who ran Post Office branches in the UK were wrongly convicted on evidence that was false, because of faults in an accounting system called Horizon. In England and Wales, the courts assumed that a computer was working properly unless someone could show that it wasn't. They still do.[^1] Showing that a computer is wrong is hard to do from behind a shop counter.
 
 So before a machine's answer counts against somebody, let them see the facts behind it, and give them a human who can overrule it. The guard got both by leaning over.
 

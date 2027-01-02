@@ -62,7 +62,7 @@ A useful measure tells you whether the control is doing its job. For this one, t
 
 The first was nine minutes. Ellen went to find out the second, and came back looking less cheerful. The venue had 46 logins. The alert watched 43. The other three belonged to the company that ran the ticket scanners, and signed in another way.
 
-A test tells you about the thing you tested. You also have to ask what you didn't test, which is why any claim that "all our checks passed" needs a second number after it.
+A test tells you about the thing you tested. You also have to ask what you didn't test, which is why any claim that "all our checks passed" needs a number after it.
 
 ## A rule, not a sticker
 
