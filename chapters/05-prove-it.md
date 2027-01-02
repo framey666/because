@@ -32,7 +32,7 @@ Seven of those nine minutes went on Blue looking for the button. So Ellen wrote 
 
 "It worked this morning," said the guard.
 
-A quiet alarm sounds the same whether nothing is wrong or the alarm is broken. So you have to make it ring on purpose. No band walks on stage and hopes. Somebody goes out first, hits every drum and says "two" into every microphone, even though it all worked last night. And somebody tried Bond's exploding pen before he did.
+A quiet alarm sounds the same whether nothing is wrong or the alarm is broken. So you have to make it ring on purpose. No band walks on stage and hopes. Somebody goes out first, hits every drum and says "two" into every microphone, even though it all worked last night. And somebody tried Bond's exploding pen before he did. We never hear how they got on.
 
 They agreed on a soundcheck for the alert every Monday, and another whenever something around it changed: a new phone, a new system, a new Blue.
 
@@ -62,7 +62,7 @@ A useful measure tells you whether the control is doing its job. For this one, t
 
 The first was nine minutes. Ellen went to find out the second, and came back looking less cheerful. The venue had 46 logins. The alert watched 43. The other three belonged to the company that ran the ticket scanners, and signed in another way.
 
-A test tells you about the thing you tested. You also have to ask what you didn't test, which is why any claim that "all our checks passed" needs a second number after it.
+A test tells you about the thing you tested. You also have to ask what you didn't test, which is why any claim that "all our checks passed" needs a number after it.
 
 ## A rule, not a sticker
 

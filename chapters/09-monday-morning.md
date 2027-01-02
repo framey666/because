@@ -67,7 +67,7 @@ Those are the only three endings. Pick one and write it down, so that next year'
 
 > **Lock the laptop and the spare codes in the drawer. Lock the phone. Copy the laptop every night.**
 >
-> - Why: if either is stolen, I could lose the business and my customers' details.
+> - Why: if the laptop or the phone is stolen, I could lose the business and my customers' details.
 > - Whose job: mine.
 > - Last tried: today. Found the phone from the laptop, and opened a design from the copy. The key is still on the hook, so move it tonight.
 > - Look again: in six months, or when I get a new gadget.

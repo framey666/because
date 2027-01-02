@@ -30,13 +30,13 @@ Any of them would have found the missing money in the end. None of them would ha
 
 Most assurance runs on a calendar: monthly checks, quarterly meetings, annual audits. That rhythm suited attackers who were short of time and people. A convincing email took research. Breaking through a network took skilled people, who need sleep, wages and lunch.
 
-In April 2026 the UK's AI Security Institute tested a model called Claude Mythos Preview on a simulated company network. The attack had 32 steps, and the institute reckoned a human would need about 20 hours to complete it. The model got all the way through in three attempts out of ten, the first to do so.[^1]
+In April 2026 the UK's AI Security Institute tested a model called Claude Mythos Preview on a simulated company network. The attack had 32 steps, and the institute reckoned a human would need about 20 hours to complete it. The model got all the way through in three attempts out of ten. No model had done that before.[^1]
 
 Now the small print, because this is a book about evidence. Nobody was defending the test network, so the institute couldn't say whether the model would beat a well-defended one. Nor did it say how long the model took.
 
 By December it had timed a newer model on a harder network, with better locks but still nobody watching. The fastest run took five hours and eighteen minutes, and cost about fifty dollars.[^2]
 
-That's hours, not minutes. The minutes are yours. AI shrinks the time you have to respond: if a whole attack fits inside a working day, noticing and stopping it must fit inside a small piece of one. That conclusion is mine, not the institute's. But no monthly check can do it, however neatly it's signed.
+That's hours, not minutes. The minutes are yours. AI shrinks the time you have to respond: if a whole attack fits inside a working day, noticing and stopping it must fit inside a small piece of one. That conclusion is mine, not the institute's. But no monthly check is that quick, however neatly it's signed.
 
 ## Three clocks
 
@@ -60,7 +60,9 @@ Blue was quick because the slow thinking had been done months before, by someone
 
 So decide early what gets blocked, who can block it, and that they won't be in trouble if they're wrong. Let machines do the watching, since they don't get bored.
 
-The institute's own advice in April was gloriously dull: install updates, control access, configure things properly, and keep logs, which are a computer's diary of who did what. Most of that is in Cyber Essentials, a UK scheme for getting the basics right, which we'll meet in Chapter 6. Every Bond has an army of people behind the agent, and somebody in it is doing the updates.
+The institute's own advice in April was gloriously dull: install updates, control access, configure things properly, and keep logs, which are a computer's diary of who did what. Most of that is in Cyber Essentials, a UK scheme for getting the basics right, which we'll meet in Chapter 6.
+
+Every Bond has an army of people behind the agent. Somebody books the flights, charges the watch and installs the updates. Nobody makes a film about them, but it would be a very short film without them.
 
 ## What this means for you
 
